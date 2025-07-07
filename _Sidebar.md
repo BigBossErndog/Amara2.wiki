@@ -1,3 +1,5 @@
+[Home](https://github.com/BigBossErndog/Amara2/wiki)
+
 Tutorials By Ernest Placido
 - Starting your first project.
 - Global Helper Objects.
