@@ -1,5 +1,6 @@
 Upon creating a new project, provided you linked a code editor, you will be greeted by an ```index.lua``` file that looks like this:
 
+
 ```lua
 -- Welcome to your new world
 
