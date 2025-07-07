@@ -4,7 +4,7 @@ Hi, these tutorials are written to get you started on using Amara2!
 If you need any help, I'm available for you to ask questions over in the [Discord server](https://discord.gg/wEfZN8zGnT). There may be others willing to help too!
 
 ### Tutorial list
-- Creator:createWorld, starting your first project.
+- Starting your first project.
 - Global Helper Objects.
 - Creating, Loading and Defining Nodes.
 - Scenes and Cameras.
@@ -18,3 +18,5 @@ If you need any help, I'm available for you to ask questions over in the [Discor
 - Tilemaps (using Tiled).
 - Simple collision physics.
 - OpenGL and Shaders.
+
+### Starting your first project.
