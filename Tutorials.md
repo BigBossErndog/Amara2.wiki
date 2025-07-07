@@ -18,5 +18,3 @@ If you need any help, I'm available for you to ask questions over in the [Discor
 - Tilemaps (using Tiled).
 - Simple collision physics.
 - OpenGL and Shaders.
-
-### Starting your first project.
