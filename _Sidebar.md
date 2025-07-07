@@ -1,4 +1,4 @@
-Tutorials
+Tutorials By Ernest Placido
 - Starting your first project.
 - Global Helper Objects.
 - Creating, Loading and Defining Nodes.
