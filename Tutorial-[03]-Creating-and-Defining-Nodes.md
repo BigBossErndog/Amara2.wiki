@@ -56,7 +56,7 @@ Alternatively if you want to deactivate a node (no showing and no updating) with
 Sometimes you may want to extend the functionality of a Node.
 For this you use ```Nodes:define()```. Typically you'd do so in its own ```.lua``` file.
 
-For example, if I made the file "*lua_scripts/Player.lua*":
+For example, if I made the file "*lua_scripts/custom_nodes/Player.lua*":
 ```lua
 Nodes:define("Player", "Sprite", { -- Defining Player, extending from the Sprite node.
     -- Your definition table.
@@ -69,3 +69,6 @@ Nodes:define("Player", "Sprite", { -- Defining Player, extending from the Sprite
 ```
 
 You have to then load this node into your game. You can do so via your ```index.lua``` file.
+```
+Nodes:load("custom_nodes/Player") -- Searches for "custom_nodes/Player.lua" or "custom_nodes/Player.luac"
+```
