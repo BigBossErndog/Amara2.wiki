@@ -30,7 +30,7 @@ end
 ```
 
 ## Destroying a Node
-You can destroy a ```Node``` to remove it. It will be removed automatically from its parent's list of children, and a destroyed node's own children will be automatically destroyed too.
+You can destroy a ```Node``` to obliterate it (and also its children) from existence. It will be removed automatically from its parent's list of children, and eventually also removed from memory (so make sure you are no longer referencing it anywhere).
 
 ```lua
 onCreate = function(self)
