@@ -10,7 +10,7 @@
 - [07] Text and text manipulation.
 - [08] Audio system.
 - [09] Controls (Keyboard and Gamepads)
-- [10] Node Input (clicking and hovering over stuff).
+- [10] Node Input (clicking and hovering).
 - [11] A crash course on making GUI.
 - [12] Tilemaps (using Tiled).
 - [13] Simple collision physics.
