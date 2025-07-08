@@ -3,7 +3,8 @@ Before we get into the tutorial I wanted to introduce you to your global helper 
 - ```Creator``` is the master object that holds and manages your game, and is the object responsible for creating your ```Worlds``` with ```Creator:createWorld```.
 
 - ```Nodes``` holds all your ```Node``` definitions. You will use this to define all your custom nodes.
-- ```Scripts``` is used to manage all your non-Node-related Lua scripts. Use functions such as ```Scripts:run("script path or key")``` to execute a Lua script, or ```Scripts:load("script key", "script path")``` to load a script.
+
+- ```Scripts``` is used to manage all your non-node-related Lua scripts. Use functions such as ```Scripts:run("script path or key")``` to execute a Lua script, or ```Scripts:load("script key", "script path")``` to load a script.
 
 - ```System``` holds all the functions used to interact with the OS with functions such as ```System:readFile()``` and ```System:writeFile()```. There will be a dedicated tutorial on ```System``` later.
 
