@@ -1,7 +1,7 @@
 ### - [Home](https://github.com/BigBossErndog/Amara2/wiki)
 
 ### - [Tutorials By Ernest Placido](https://github.com/BigBossErndog/Amara2/wiki/Tutorials)
-- [Starting your first project](https://github.com/BigBossErndog/Amara2/wiki/Tutorial:-Starting-your-first-project.).
+- 1) [Starting your first project](https://github.com/BigBossErndog/Amara2/wiki/Tutorial:-Starting-your-first-project.).
 - Global Helper Objects.
 - Creating, Loading and Defining Nodes.
 - Scenes and Cameras.
