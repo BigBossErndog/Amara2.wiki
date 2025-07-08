@@ -11,7 +11,7 @@ onCreate = function(self)
 end
 ```
 
-You could then create child nodes of your Sprite. For example, adding sprites to another sprite will attach them to the base sprite and they will all move around together.
+You could then create child nodes of your Sprite. For example, adding sprites to another sprite will attach them to the base sprite and they will all move around and rotate together.
 
 ```lua
 onCreate = function(self)
