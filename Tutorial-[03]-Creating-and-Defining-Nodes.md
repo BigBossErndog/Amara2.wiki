@@ -23,6 +23,6 @@ onCreate = function(self)
         texture = "mySpritesheet"
     })
     
-    -- mySprite2 is now attached to mySprite1
+    -- mySprite2 is now attached to mySprite1!
 end
 ```
