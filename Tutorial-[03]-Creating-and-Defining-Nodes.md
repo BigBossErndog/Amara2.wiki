@@ -43,7 +43,7 @@ end,
 onUpdate = function(self)
     if Keyboard:justPressed(Key.Space) then
         local mySprite = self:getChild("mySprite")
-        if mySprite then
+        if mySprite then -- check if 'mySprite' exists
             mySprite:destroy()
         end
     end
