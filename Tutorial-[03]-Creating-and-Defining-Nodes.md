@@ -84,3 +84,5 @@ onCreate = function(self)
     })
 end
 ```
+
+You can also make custom nodes extending from your own custom nodes.
