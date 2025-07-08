@@ -1,4 +1,4 @@
-Before we get into the tutorial I wanted to introduce you to your global helper objects that you will be interacting with throughout your games. They are recognized as their names are capitalized, and are accessible from anywhere in your project.
+Before we get into future tutorials I wanted to introduce you to your global helper objects that you will be interacting with throughout your games. They are recognized as their names are capitalized, and are accessible from anywhere in your project.
 
 - ```Creator``` is the master object that holds and manages your game, and is the object responsible for creating your ```Worlds``` with ```Creator:createWorld```.
 
