@@ -61,3 +61,5 @@ Also take note of ```onDestroy``` which is called when your Node is destroyed. Y
 
 
 You now have your world and you can begin making your first game!
+
+[Click here for Tutorial [02] Global Objects](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B02%5D-Global-Helper-Objects).
