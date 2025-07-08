@@ -70,5 +70,6 @@ Nodes:define("Player", "Sprite", { -- Defining Player, extending from the Sprite
 
 You have to then load this node into your game. You can do so via your ```index.lua``` file.
 ```lua
-Nodes:load("custom_nodes/Player") -- Searches for "custom_nodes/Player.lua" or "custom_nodes/Player.luac"
+Nodes:load("custom_nodes/Player")
+ -- Searches for "custom_nodes/Player.lua" or "custom_nodes/Player.luac"
 ```
