@@ -1,3 +1,5 @@
+## Creator:createWorld
+
 Upon creating a new project, provided you linked a code editor, you will be greeted by an ```index.lua``` file that looks like this:
 
 
@@ -33,7 +35,7 @@ return Creator:createWorld({
 })
 ```
 
-The table passed as the second argument to ```createWorld``` is your definition table used to define various aspects of your game. The ```World``` that this function creates in the first of the ```Nodes``` that you'll be dealing with in Amara2!
+The table passed as the second argument to ```Creator:createWorld``` is your definition table used to define various aspects of your game. The ```World``` that this function creates in the first of the ```Nodes``` that you'll be dealing with in Amara2!
 
 The ```window``` part of your definition table defines the properties of your game's window (particularly on desktop platforms where the window is an important part of the OS).
 
@@ -46,3 +48,5 @@ self.world.screenMode = ScreenMode.BorderlessWindowed```
 
 - ```title``` is used to set the title of your window.
 - There are options for creating a transparent window to create interactive desktop elements such as: ```transparent```, ```alwaysOnTop``` and ```clickThrough``` - all of which are set with ```true``` or ```false```.
+
+## onPreload, onCreate and onUpdate
