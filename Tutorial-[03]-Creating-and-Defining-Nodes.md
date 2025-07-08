@@ -58,7 +58,7 @@ For this you use ```Nodes:define``` in its own ```.lua``` file.
 
 For example, if I made the file "*lua_scripts/Player.lua*":
 ```lua
-return Nodes:define("Player", "Sprite", { -- Defining Player, extending from the Sprite node.
+Nodes:define("Player", "Sprite", { -- Defining Player, extending from the Sprite node.
     -- Your definition table.
     texture = "myPlayerSpritesheet",
 
