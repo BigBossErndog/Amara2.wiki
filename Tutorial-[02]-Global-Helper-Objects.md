@@ -14,4 +14,6 @@ Before we get into future tutorials I wanted to introduce you to your global hel
 
 - ```Controls``` is used to create and handle your own control schemes (e.g. define multiple inputs to the same action, or handling user-defined controls).
 
+Don't worry too much for now, you'll see them again and again. You'll be familiar with them soon.
+
 [Click here for Tutorial [03] Creating and Defining Nodes](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B03%5D-Creating-and-Defining-Nodes)
