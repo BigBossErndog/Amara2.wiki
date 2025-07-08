@@ -6,7 +6,7 @@ Before we get into future tutorials I wanted to introduce you to your global hel
 
 - ```Scripts``` is used to manage all your non-node-related Lua scripts. Use functions such as ```Scripts:run()``` to execute a Lua script, or ```Scripts:load()``` to load a script to use later.
 
-- ```System``` holds all the functions used to interact with the OS with functions such as ```System:readFile()``` and ```System:writeFile()```. There will be a dedicated tutorial on ```System``` later.
+- ```System``` holds all the functions used to interact with the OS with functions such as ```System:readFile()``` and ```System:writeFile()```.
 
 - ```Keyboard``` is used to handle all your keyboard input.
 
