@@ -35,7 +35,7 @@ return Creator:createWorld({
 })
 ```
 
-The table passed as the second argument to ```Creator:createWorld``` is your definition table used to define various aspects of your game. The ```World``` that this function creates in the first of the ```Nodes``` that you'll be dealing with in Amara2!
+The table passed as the second argument to ```Creator:createWorld()``` is your definition table used to define various aspects of your game. The ```World``` that this function creates in the first of the ```Nodes``` that you'll be dealing with in Amara2!
 
 The ```window``` part of your definition table defines the properties of your game's window (particularly on desktop platforms where the window is an important part of the OS).
 
