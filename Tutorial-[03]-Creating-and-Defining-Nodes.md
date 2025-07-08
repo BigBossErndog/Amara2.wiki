@@ -73,3 +73,13 @@ You have to then load this node into your game. You can do so via your ```index.
 Nodes:load("custom_nodes/Player")
  -- Searches for "custom_nodes/Player.lua" or "custom_nodes/Player.luac"
 ```
+
+You can now use this custom nodes from anywhere in your project, e.g.
+
+```
+onCreate = function(self)
+    self:createChild("Player", {
+        x = -100,
+        Y = 100
+    })
+end
