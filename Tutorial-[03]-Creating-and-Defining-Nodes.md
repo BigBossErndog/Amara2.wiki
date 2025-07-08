@@ -68,13 +68,13 @@ Nodes:define("Player", "Sprite", { -- Defining Player, extending from the Sprite
 })
 ```
 
-You have to then load this node into your game. You can do so via your ```index.lua``` file.
+You have to then load this node into your game. You can do so from anywhere in your project, but I'd recommend doing it via your ```index.lua``` file.
 ```lua
 Nodes:load("custom_nodes/Player")
  -- Searches for "custom_nodes/Player.lua" or "custom_nodes/Player.luac"
 ```
 
-You can now use this custom nodes from anywhere in your project, e.g.
+You can now use this custom node from anywhere in your project, e.g.
 
 ```lua
 onCreate = function(self)
