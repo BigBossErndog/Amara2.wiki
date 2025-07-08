@@ -1,5 +1,5 @@
 ## Creating Child Nodes
-Every ```Node``` in your game is to be created as a child of your ```World`` node, in a big World Tree of nodes being children of nodes.
+Every ```Node``` in your game is to be created as a child of your ```World`` node, in a big World Tree of nodes being children of other nodes.
 
 For example in your World's ```onCreate``` function you'd create a sprite like this:
 
