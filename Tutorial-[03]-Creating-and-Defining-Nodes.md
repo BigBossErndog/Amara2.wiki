@@ -1,7 +1,7 @@
 ## Creating Child Nodes
 Every ```Node``` in your game is to be created as a child of your ```World`` node, in a big World Tree of nodes being children of nodes.
 
-For example on your World's ```onCreate``` function you'd create a sprite like this:
+For example in your World's ```onCreate``` function you'd create a sprite like this:
 
 ```lua
 onCreate = function(self)
