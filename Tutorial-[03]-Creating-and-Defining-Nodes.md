@@ -86,3 +86,5 @@ end
 ```
 
 You can also make custom nodes extending from your own custom nodes.
+
+Click here for Tutorial [04] Loading Assets
