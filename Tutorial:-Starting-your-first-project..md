@@ -50,3 +50,14 @@ self.world.screenMode = ScreenMode.BorderlessWindowed```
 - There are options for creating a transparent window to create interactive desktop elements such as: ```transparent```, ```alwaysOnTop``` and ```clickThrough``` - all of which are set with ```true``` or ```false```.
 
 ## onPreload, onCreate and onUpdate
+
+Every ```Node``` has three main functions that you will be frequently using, and your ```World``` is no exception. Define them as part of your Node's definition table.
+
+- ```onPreload``` is called when your Node is loaded in. You can use this function to load in assets.
+- ```onCreate``` is called when your Node is created, use this function to create child nodes for various elements of the game.
+- ```onUpdate``` is called every frame, use this function for your ongoing game logic such as player controls.
+
+Also take note of ```onDestroy``` which is called when your Node is destroyed. You can place any clean-up tasks in this function, but be aware that child nodes are automatically destroyed when their parent is destroyed.
+
+
+You now have your world and you can begin making your first game!
