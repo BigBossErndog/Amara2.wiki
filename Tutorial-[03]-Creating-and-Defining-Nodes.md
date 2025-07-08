@@ -29,7 +29,7 @@ onCreate = function(self)
 end
 ```
 
-``` Destroying a Node
+## Destroying a Node
 You can destroy a ```Node``` to remove it. It will be removed automatically from its parent's list of children, and a destroyed node's own children will be automatically destroyed too.
 
 ```lua
