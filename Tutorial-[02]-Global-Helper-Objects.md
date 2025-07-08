@@ -12,4 +12,6 @@ Before we get into future tutorials I wanted to introduce you to your global hel
 
 - ```Gamepads``` is used to handle all your gamepad input.
 
+- ```Controls``` is used to create and handle your own control schemes (e.g. define multiple inputs to the same action, or handling user-defined controls).
+
 [Click here for Tutorial [03] Creating and Defining Nodes](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B03%5D-Creating-and-Defining-Nodes)
