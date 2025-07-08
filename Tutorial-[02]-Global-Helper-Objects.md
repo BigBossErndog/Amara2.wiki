@@ -12,4 +12,4 @@ Before we get into the tutorial I wanted to introduce you to your global helper 
 
 - ```Gamepads``` is used to handle all your gamepad input.
 
-[Click here for Tutorial [03] Creating and Defining Nodes](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B03%5D-Creating-and-Defining-Nodes).
+[Click here for Tutorial [03] Creating and Defining Nodes](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B03%5D-Creating-and-Defining-Nodes)
