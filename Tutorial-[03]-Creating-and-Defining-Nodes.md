@@ -54,7 +54,7 @@ Alternatively if you want to deactivate a node (no showing and no updating) with
 
 ## Defining A Custom Node
 Sometimes you may want to extend the functionality of a Node.
-For this you use ```Nodes:define```. Typically you'd do so in its own ```.lua``` file.
+For this you use ```Nodes:define()```. Typically you'd do so in its own ```.lua``` file.
 
 For example, if I made the file "*lua_scripts/Player.lua*":
 ```lua
