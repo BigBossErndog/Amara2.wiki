@@ -45,3 +45,4 @@ The ```window``` part of your definition table defines the properties of your ga
 self.world.screenMode = ScreenMode.BorderlessWindowed```
 
 - ```title``` is used to set the title of your window.
+- There are options for creating a transparent window to create interactive desktop elements such as: ```transparent```, ```alwaysOnTop``` and ```clickThrough``` - all of which are set with ```true``` or ```false```.
