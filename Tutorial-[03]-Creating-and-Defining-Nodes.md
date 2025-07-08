@@ -28,3 +28,23 @@ onCreate = function(self)
     -- It will now be attached 100 pixels to the right of mySprite1
 end
 ```
+
+``` Destroying a Node
+You can destroy a ```Node``` to remove it. It will be removed automatically from its parent's list of children, and a destroyed node's own children will be automatically destroyed too.
+
+```lua
+onCreate = function(self)
+    self:createChild("Sprite", {
+        id = "mySprite",
+        texture = "mySpritesheet"
+    })
+end,
+
+onUpdate = function(self)
+    if Keyboard:justPressed(Key.Space) then
+        local mySprite = self:getChild("mySprite")
+        if mySprite then
+            mySprite:destroy()
+        end
+    end
+end
