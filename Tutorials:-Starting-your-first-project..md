@@ -13,7 +13,7 @@ return Creator:createWorld({
 
         screenMode = ScreenMode.Windowed,
         
-        title = "${Window_Title}"
+        title = "Your Window Title"
     },
 
     onPreload = function(self)
@@ -33,15 +33,15 @@ return Creator:createWorld({
 })
 ```
 
-The table passed as the second argument to ```createWorld``` is your definition table used to define aspects of your game.
+The table passed as the second argument to ```createWorld``` is your definition table used to define various aspects of your game. The ```World``` that this function creates in the first of the ```Nodes``` that you'll be dealing with in Amara2!
 
-The ```window``` part of your 
+The ```window``` part of your definition table defines the properties of your game's window (particularly on desktop platforms where the window is an important part of the OS).
 
-```width``` and ```height``` define the size of your window in desktop space.
+- ```width``` and ```height``` define the size of your window in desktop space.
 
+- ```virtualWidth``` and ```virtualHeight``` are used to simulate a specified resolution and scale your game accordingly. Very useful for pixel art where you may want to simulate very low resolution reminiscent of old games consoles.
 
-```virtualWidth``` and ```virtualHeight``` are used to simulate a specified resolution and scale your game accordingly. Very useful for pixel art where you may want to simulate very low resolution reminiscent of old games consoles.
-
-
-```screenMode``` defines how you game's window is presented. Your options are ```ScreenMode.Windowed```, ```ScreenMode.BorderlessWindowed```, ```ScreenMode.Fullscreen``` and ```ScreenMode.BorderlessFullscreen```. You can change the screen mode from any node, e.g: ```lua
+- ```screenMode``` defines how you game's window is presented. Your options are ```ScreenMode.Windowed```, ```ScreenMode.BorderlessWindowed```, ```ScreenMode.Fullscreen``` and ```ScreenMode.BorderlessFullscreen```. You can change the screen mode from any node, e.g: ```lua
 self.world.screenMode = ScreenMode.BorderlessWindowed```
+
+- ```title``` is used to set the title of your window.
