@@ -43,11 +43,16 @@ The ```window``` part of your definition table defines the properties of your ga
 
 - ```virtualWidth``` and ```virtualHeight``` are used to simulate a specified resolution and scale your game accordingly. Very useful for pixel art where you may want to simulate very low resolution reminiscent of old games consoles.
 
-- ```screenMode``` defines how you game's window is presented. Your options are ```ScreenMode.Windowed```, ```ScreenMode.BorderlessWindowed```, ```ScreenMode.Fullscreen``` and ```ScreenMode.BorderlessFullscreen```. You can change the screen mode from any node, e.g: ```lua
-self.world.screenMode = ScreenMode.BorderlessWindowed```
+- ```screenMode``` defines how you game's window is presented. Your options are ```ScreenMode.Windowed```, ```ScreenMode.BorderlessWindowed```, ```ScreenMode.Fullscreen``` and ```ScreenMode.BorderlessFullscreen```.
 
 - ```title``` is used to set the title of your window.
 - There are options for creating a transparent window to create interactive desktop elements such as: ```transparent```, ```alwaysOnTop``` and ```clickThrough``` - all of which are set with ```true``` or ```false```.
+
+You can change any of these properties at any time, from any node.
+e.g.
+```lua
+self.world.screenMode = ScreenMode.Fullscreen
+```
 
 ## onPreload, onCreate and onUpdate
 
