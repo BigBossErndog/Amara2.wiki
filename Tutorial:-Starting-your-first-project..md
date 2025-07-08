@@ -1,6 +1,6 @@
 ## Creator:createWorld
 
-Upon creating a new project, provided you linked a code editor, you will be greeted by an ```index.lua``` file that looks like this:
+Upon creating a new project (provided you linked a code editor to Amara2) you will be greeted by an ```index.lua``` file that looks like this:
 
 
 ```lua
