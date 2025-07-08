@@ -48,7 +48,7 @@ The ```window``` part of your definition table defines the properties of your ga
 - ```title``` is used to set the title of your window.
 - There are options for creating a transparent window to create interactive desktop elements such as: ```transparent```, ```alwaysOnTop``` and ```clickThrough``` - all of which are set with ```true``` or ```false```.
 
-You can change any of these properties at any time, from any node.
+You can change any of these properties at any time, from any node. Every node has a property that references the world it is part of.
 e.g.
 ```lua
 self.world.screenMode = ScreenMode.Fullscreen
@@ -63,7 +63,11 @@ Every ```Node``` has three main functions that you will be frequently using, and
 - ```onUpdate``` is called every frame, use this function for your ongoing game logic such as player controls.
 
 Also take note of ```onDestroy``` which is called when your Node is destroyed. You can place any clean-up tasks in this function, but be aware that child nodes are automatically destroyed when their parent is destroyed.
+Destroying your world will close your entire game.
 
+```lua
+self.world:destroy() -- The game will now close.
+```
 
 You now have your world and you can begin making your first game!
 
