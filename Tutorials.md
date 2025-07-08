@@ -6,14 +6,14 @@ If you need any help, I'm available for you to ask questions over in the [Discor
 ### Tutorial list
 - [01] Starting your first project.
 - [02] Global Helper Objects.
-- [03] Creating, Loading and Defining Nodes.
+- [03] Creating and Defining Nodes.
 - [04] Scenes and Cameras.
 - [05] Sprites and animations.
 - [06] Actions and Tweens.
 - [07] Text and text manipulation.
 - [08] Audio system.
 - [09] Controls (Keyboard and Gamepads)
-- [10] Node Input (clicking and hovering over stuff).
+- [10] Node Input (clicking and hovering).
 - [11] A crash course on making GUI.
 - [12] Tilemaps (using Tiled).
 - [13] Simple collision physics.
