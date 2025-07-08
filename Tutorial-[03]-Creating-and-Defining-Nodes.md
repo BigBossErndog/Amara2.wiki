@@ -51,3 +51,19 @@ end
 ```
 
 Alternatively if you want to deactivate a node (no showing and no updating) without fully destroying it you can call ```deactivate()``` and ```activate()``` instead.
+
+## Defining A Custom Node
+Sometimes you may want to extend the functionality of a Node.
+For this you use ```Nodes:define``` in its own ```.lua``` file.
+
+For example, if I made the file "*lua_scripts/Player.lua*":
+```lua
+return Nodes:define("Player", "Sprite", { -- Defining Player, extending from the Sprite node.
+    -- Your definition table.
+    texture = "myPlayerSpritsheet",
+
+    onUpdate = function(self)
+        -- Enter your player controls here.
+    end
+})
+```
