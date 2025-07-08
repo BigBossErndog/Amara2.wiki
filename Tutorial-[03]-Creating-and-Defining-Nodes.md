@@ -76,10 +76,11 @@ Nodes:load("custom_nodes/Player")
 
 You can now use this custom nodes from anywhere in your project, e.g.
 
-```
+```lua
 onCreate = function(self)
     self:createChild("Player", {
         x = -100,
         Y = 100
     })
 end
+```
