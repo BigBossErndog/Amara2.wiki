@@ -1,0 +1,28 @@
+## Creating Child Nodes
+Every ```Node``` in your game is to be created as a child of your ```World`` node, in a big World Tree of nodes being children of nodes.
+
+For example on your World's ```onCreate``` function you'd create a sprite like this:
+
+```lua
+onCreate = function(self)
+    local mySprite = self:createChild("Sprite", {
+        texture = "mySpritesheet"
+    })
+end
+```
+
+You could then create child nodes of your Sprite. For example, adding sprites to another sprite will attach them to the base sprite and they will all move around together.
+
+```lua
+onCreate = function(self)
+    local mySprite1 = self:createChild("Sprite, {
+        texture = "mySpritesheet"
+    })
+
+    local mySprite2 = mySprite1:createChild("Sprite", {
+        texture = "mySpritesheet"
+    })
+    
+    -- mySprite2 is now attached to mySprite1
+end
+```
