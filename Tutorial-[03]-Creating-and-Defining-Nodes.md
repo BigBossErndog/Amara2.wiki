@@ -20,9 +20,11 @@ onCreate = function(self)
     })
 
     local mySprite2 = mySprite1:createChild("Sprite", {
-        texture = "mySpritesheet"
+        texture = "mySpritesheet",
+        x = 100
     })
     
     -- mySprite2 is now attached to mySprite1!
+    -- It will now be attached 100 pixels to the right of mySprite1
 end
 ```
