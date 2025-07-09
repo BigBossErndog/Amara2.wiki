@@ -7,14 +7,16 @@ If you need any help, I'm available for you to ask questions over in the [Discor
 - [01] Starting your first project.
 - [02] Global Helper Objects.
 - [03] Creating and Defining Nodes.
-- [04] Scenes and Cameras.
-- [05] Sprites and animations.
-- [06] Actions and Tweens.
-- [07] Text and text manipulation.
-- [08] Audio system.
-- [09] Controls (Keyboard and Gamepads)
-- [10] Node Input (clicking and hovering).
-- [11] A crash course on making GUI.
-- [12] Tilemaps (using Tiled).
-- [13] Simple collision physics.
-- [14]OpenGL and Shaders.
+- [04] Loading Assets.
+- [05] Scenes and Cameras.
+- [06] Sprites and animations.
+- [07] Actions and Tweens.
+- [08] Text and text manipulation.
+- [09] Audio system.
+- [10] Controls (Keyboard and Gamepads)
+- [11] Node Input (clicking and hovering).
+- [12] A crash course on making GUI.
+- [13] Tilemaps (using Tiled).
+- [14] Simple collision physics.
+- [15] System.
+- [16] OpenGL and Shaders.
