@@ -4,9 +4,9 @@ Hi, these tutorials are written to get you started on using Amara2!
 If you need any help, I'm available for you to ask questions over in the [Discord server](https://discord.gg/wEfZN8zGnT). There may be others willing to help too!
 
 ### Tutorial list
-- [01] Starting your first project.
-- [02] Global Helper Objects.
-- [03] Creating and Defining Nodes.
+- [[01] Starting your first project.](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B01%5D-Starting-your-first-project)
+- [[02] Global Helper Objects.](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B02%5D-Global-Helper-Objects)
+- [[03] Creating and Defining Nodes.](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B03%5D-Creating-and-Defining-Nodes)
 - [04] Loading Assets.
 - [05] Scenes and Cameras.
 - [06] Sprites and animations.
