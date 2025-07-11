@@ -1,0 +1,52 @@
+# Loader
+
+You access the loader from any node via ```self.load``` and call the relevant functions to load the type of asset you want. It is typical to do this from ```onPreload``` from any node.
+
+The most common asset type you'll need to load into your game is an ```image```. E.g.
+
+```lua
+onPreload = function(self)
+    self.load:image("myImage", "myImage.png") -- Will look for "assets/myImage.png"
+end
+```
+
+Then you can use it for a ```Sprite``` or ```NineSlice``` node. E.g.
+```lua
+onCreate = function(self)
+    self:createChild("Sprite", {
+        texture = "myImage"
+    })
+end
+```
+
+You may also use a spritesheet to split your image up into frames. E.g.
+```lua
+onPreload = function(self)
+    self.load:image("mySpritesheet", "mySpritesheet.png", 32, 32) -- Looks for "assets/mySpritesheet.png" and splits it into 32 x 32 pixel frames.
+end
+
+We will be getting familiar with more asset types and loading them as we explore more nodes in future tutorials.
+
+# Creating a Loading Screen
+
+Loading Assets will typically block the entire game until loading all assets has finished. This can cause a visible pause in your game.
+Furthermore, loading assets will block ```onCreate``` from firing, so you can create your scene
+
+You can set the Loader ```loadRate``` to define how many assets to load per frame. This can help prevent awkward pauses while loading and allow you to create animated sprites or text to indicate loading progress.
+
+```lua
+onPreload = function(self)
+    self.load:font("myFont", "myFont.ttf", 10) -- Blocks the program while loading "myFont.ttf", pixel size 10.
+
+    self:createChild("Text", {
+        id = "loadProgressText",
+        font = "myFont",
+        text = "0%"
+    })
+
+    self.load:whenDone(function(self)
+        self:getChild("loadProgressText"):destroy() -- Clean up
+    end)
+end
+
+```
