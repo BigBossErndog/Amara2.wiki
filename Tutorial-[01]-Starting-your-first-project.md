@@ -7,6 +7,7 @@ Upon creating a new project (provided you linked a code editor to Amara2) you wi
 -- Welcome to your new world
 
 return Creator:createWorld({
+    -- This is your definition table.
     window = {
         width = 640,
         height = 360,
@@ -19,10 +20,12 @@ return Creator:createWorld({
     },
 
     onPreload = function(self)
+        -- Load your assets here.
         self.load:font("defaultFont", "fonts/PixelMplus10-Regular.ttf", 10)
     end,
 
     onCreate = function(self)
+        -- Typically you'd create stuff here.
         self:createChild("Text", {
             font = "defaultFont",
             text = "Hello World!"
@@ -30,7 +33,7 @@ return Creator:createWorld({
     end,
 
     onUpdate = function(self, deltaTime)
-
+        -- Typically you'd put your game logic here.
     end
 })
 ```
