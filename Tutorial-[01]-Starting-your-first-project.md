@@ -66,10 +66,15 @@ Every ```Node``` has three main functions that you will be frequently using, and
 - ```onUpdate``` is called every frame, use this function for your ongoing game logic such as player controls.
 
 Also take note of ```onDestroy``` which is called when your Node is destroyed. You can place any clean-up tasks in this function, but be aware that child nodes are automatically destroyed when their parent is destroyed.
-Destroying your world will close your entire game.
-
 ```lua
-self.world:destroy() -- The game will now close.
+onDestroy = function(self) -- Add this to any node's definition table.
+    -- Put any cleanup code here.
+end
+```
+
+Destroying your world will close your entire game.
+```lua
+self.world:destroy() -- Destroying the world will close the entire game.
 ```
 
 You now have your world and you can begin making your first game!
