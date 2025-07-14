@@ -24,7 +24,7 @@ You may also use a spritesheet to split your image up into frames. E.g.
 onPreload = function(self)
     self.load:image("mySpritesheet", "mySpritesheet.png", 32, 32) -- Looks for "assets/mySpritesheet.png" and splits it into 32 x 32 pixel frames.
 end
-
+```
 We will be getting familiar with more asset types and loading them as we explore more nodes in future tutorials.
 
 # Creating a Loading Screen
