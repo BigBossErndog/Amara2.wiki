@@ -68,3 +68,14 @@ onUpdate = function(self)
    end
 end
 ```
+
+You can manipulate the view of the camera via the ```scrollX``` and ```scrollY``` properties.
+
+e.g.
+```lua
+self.camera.scrollX = playerSprite.x
+self.camera.scrollY = playerSprite.y
+
+-- Alternatively you can make the camera focus on any node.
+self.camera:focusOn(playerSprite)
+```
