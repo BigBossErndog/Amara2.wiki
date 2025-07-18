@@ -140,7 +140,9 @@ end
 This works when you put custom functions in the definition tables of your custom nodes too!
 
 ## Props
-Every node has ```props``` property. Use this to store various data about your nodes!
+Every node has ```props``` property which is an empty table which you can do with as you please.
+
+Use this to store various data about your nodes!
 
 e.g. *Inside a custom Player node.
 ```lua
