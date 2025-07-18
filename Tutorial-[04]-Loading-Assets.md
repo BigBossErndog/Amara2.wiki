@@ -79,4 +79,4 @@ end
 
 Now you can now disguise the loading of assets behind a nice-looking loading screen!
 
-Click here for Tutorial [05] Scenes and Cameras
+[Click here for Tutorial [05] Scenes and Cameras](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B05%5D-Scenes-and-Cameras)
