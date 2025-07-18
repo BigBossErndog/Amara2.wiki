@@ -30,7 +30,8 @@ You can then add this scene to the world.
 First load your scene node into the game. You can do so from anywhere, such as your ```index.lua```.
 
 ```lua
-Nodes:load("scenes/Level1") -- Loads the node in file "scenes/Level1.lua" or a compiled "scenes/Level1.luac".
+-- Loads the node in file "lua_scripts/scenes/Level1.lua" or a compiled "lua_scripts/scenes/Level1.luac".
+Nodes:load("scenes/Level1")
 ```
 You can now create it in your world's ```onCreate()``` function.
 
