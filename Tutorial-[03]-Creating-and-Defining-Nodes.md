@@ -87,4 +87,37 @@ end
 
 You can also make custom nodes extending from your own custom nodes.
 
+## Custom Functions
+
+Often you will want to add custom functions to your nodes. You can do so by adding functions to the definition table!
+
+e.g. *In your World's onCreate()*
+```lua
+onCreate = function(self)
+    self:createChild("Sprite", {
+        id = "fadingSprite",
+        texture = "mySpriteTexture",
+        
+        fadeOut = function(self) -- Custom function to fade a sprite out using a tween.
+            self.tween:to({ -- Tween to go from an alpha of 1 to 0 in one second.
+                alpha = 0,
+                duration = 1
+            })
+        end
+    })
+end
+```
+
+You would then access your custom function like this:
+```lua
+onUpdate = function(self)
+    if Keyboard:justPressed(Key.Space) then
+        local sprite = self:getChild("fadingSprite")
+        sprite.func:fadeOut() -- Access your custom function with node.func
+    end
+end
+```
+
+This works when you put custom functions in the definition tables of your custom nodes too!
+
 Click here for Tutorial [04] Loading Assets
