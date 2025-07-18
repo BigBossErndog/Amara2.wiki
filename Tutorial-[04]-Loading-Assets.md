@@ -76,3 +76,7 @@ onCreate = function(self)
 end
 
 ```
+
+Now you can disguise loading behind a nice-looking loading screen!
+
+Click here for Tutorial [05] Scenes and Cameras
