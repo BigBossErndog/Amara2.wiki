@@ -5,7 +5,7 @@
 - [[02] Global Helper Objects.](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B02%5D-Global-Helper-Objects)
 - [[03] Creating and Defining Nodes.](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B03%5D-Creating-and-Defining-Nodes)
 - [[04] Loading Assets.](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B04%5D-Loading-Assets)
-- [05] Scenes and Cameras.
+- [[05] Scenes and Cameras.](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B05%5D-Scenes-and-Cameras)
 - [06] Sprites and animations.
 - [07] Actions and Tweens.
 - [08] Text and text manipulation.
