@@ -1,6 +1,8 @@
 ## Scenes
 
-While you could add nodes directly to your world and structure your game from there, a fantastic way to structure your game is by using Scenes!
+While you could add nodes directly to your world and structure your game from there, a fantastic way to structure your game is by using Scenes! 
+
+You can define the ```onPreload()```, ```onCreate()```, ```onUpdate()``` and ```onDestroy()``` function like any other node.
 
 Here is an example of creating a scene.
 
@@ -40,4 +42,28 @@ end
 
 ## Cameras
 
-Scenes come with a camera system.
+Scenes come with a camera system. Cameras allow you to control the view of the game.
+A main camera comes already set up with each scene.
+
+Here is an example of getting a camera to follow a sprite:
+
+```lua
+-- Inside your Scene's definition table.
+onCreate = function(self)
+    local playerSprite = self:createChild("Sprite",
+        id = "playerSprite",
+        texture = "myPlayerSpritesheet",
+        onUpdate = function(self)
+            -- Insert your player controls here.
+        end
+    })
+
+    scene.camera:startFollow(playerSprite)
+end,
+
+onUpdate = function(self)
+   if Keyboard:justPressed(Key.Space) then
+       self.camera:stopFollow() -- Stop following the player.
+   end
+end
+```
