@@ -61,7 +61,7 @@ onPreload = function(self)
     self.load:whenDone(function(self) -- Fires when loading is complete.
         self:getChild("loadProgressText"):destroy() -- Clean up, remove loading text
     end)
-end
+end,
 
 onCreate = function(self)
     -- onCreate() only fires once all assets have finished loading.
