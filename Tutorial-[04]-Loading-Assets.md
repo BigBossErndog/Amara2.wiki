@@ -29,7 +29,7 @@ We will be getting familiar with more asset types and loading them as we explore
 
 # Creating a Loading Screen
 
-Loading Assets will typically block the entire game until loading all assets has finished. This can cause a visible pause in your game.
+Loading your assets will typically block the entire game until loading all assets has finished. This can cause a visible pause in your game.
 Furthermore, loading assets will block ```onCreate``` from firing, so you can create your scene
 
 You can set the Loader ```loadRate``` to define how many assets to load per frame. This can help prevent awkward pauses while loading and allow you to create animated sprites or text to indicate loading progress.
@@ -38,15 +38,35 @@ You can set the Loader ```loadRate``` to define how many assets to load per fram
 onPreload = function(self)
     self.load:font("myFont", "myFont.ttf", 10) -- Blocks the program while loading "myFont.ttf", pixel size 10.
 
-    self:createChild("Text", {
+    self:createChild("Text", { -- Yes, you can still create child nodes from onPreload
         id = "loadProgressText",
         font = "myFont",
         text = "0%"
     })
 
-    self.load:whenDone(function(self)
-        self:getChild("loadProgressText"):destroy() -- Clean up
+    self.load:whenDone(function(self) -- Fires when loading is complete.
+        self:getChild("loadProgressText"):destroy() -- Clean up, remove loading text
     end)
+
+    self.load.loadRate = 5 
+    -- Assets loaded from here will not block the game.
+    -- The game will load 5 assets per frame, this can give you a smooth loading screen.
+
+    self.load:tilemap("level1", "level1.tmx") -- loads "assets/level1.tmx", a tilemap made with Tiled.
+    self.load:spritesheet("playerSprite", "playerSprite.png")
+    -- etc, keep loading from here.
+end
+
+onCreate = function(self)
+    -- onCreate() only fires once all assets have finished loading.
+    
+    self:createChild("Tilemap", {
+        tilemap = "level1"
+    })
+
+    self:createChild("Sprite", {
+        texture = "playerSprite"
+    })
 end
 
 ```
