@@ -6,6 +6,7 @@ For example in your World's ```onCreate``` function you'd create a sprite like t
 ```lua
 onCreate = function(self)
     local mySprite = self:createChild("Sprite", {
+        Id = "MySprite"
         texture = "mySpritesheet"
     })
 end
@@ -16,10 +17,16 @@ You could then create child nodes of your Sprite. For example, adding sprites to
 ```lua
 onCreate = function(self)
     local mySprite1 = self:createChild("Sprite, {
-        texture = "mySpritesheet"
+        id = "MySprite1",
+        texture = "mySpritesheet",
+
+        sayHello = function(self)
+            print("Hello from", self.id, "!")
+        end
     })
 
     local mySprite2 = mySprite1:createChild("Sprite", {
+        id = "MySprite2",
         texture = "mySpritesheet",
         x = 100
     })
@@ -28,6 +35,17 @@ onCreate = function(self)
     -- It will now be attached 100 pixels to the right of mySprite1
 end
 ```
+
+You may need to grab your children. You can do so by setting an id for your nodes, as I have above.
+The use the ```getChild()``` function to grab those children.
+
+```lua
+onUpdate = function(self)
+    if Keyboard:justPressed(Key.Space) then
+        local sprite1 = self:getChild("MySprite1")
+        sprite1.func:sayHello() -- Prints "Hello from MySprite1!"
+    end
+end
 
 ## Destroying a Node
 You can destroy a ```Node``` to obliterate it (and also its children) from existence. It will be removed automatically from its parent's list of children, and eventually also removed from memory (so make sure you are no longer referencing it anywhere).
@@ -119,5 +137,32 @@ end
 ```
 
 This works when you put custom functions in the definition tables of your custom nodes too!
+
+## Props
+Every node has ```props``` property. Use this to store various data about your nodes!
+
+e.g. *Inside a custom Player node.
+```lua
+onCreate = function(self)
+    self.props.health = 100 -- Use 'props' to store info like health.
+end
+```
+You can also store nodes in your props, which is another way to easily access nodes you create.
+```lua
+onCreate = function(self)
+    self.props.player = self:createChild("Sprite", {
+        texture = "myPlayerTexture",
+
+        jump = function(self)
+            -- Insert jump logic here.
+        end
+    })
+end,
+onUpdate = function(self)
+    if Keyboard:justPressed(Key.Space) then
+        self.props.player.func:jump()
+    end
+end
+```
 
 [Click here for Tutorial [04] Loading Assets](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B04%5D-Loading-Assets)
