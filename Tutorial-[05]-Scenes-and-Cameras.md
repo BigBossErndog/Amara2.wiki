@@ -91,3 +91,24 @@ self.camera.tween:to({
 })
 --- This will glide the camera to the player's position in one second.
 ```
+
+## Transitions
+You will need to transition between your various scenes using Transitions.
+Transitions are the various ways to switch between scenes.
+
+One such transition is a fade-in / fade-out transition, which you can do using the "FillTransition" node!
+
+```lua
+onUpdate = function(self)
+    if self.props.levelComplete && not self.props.transitioning then
+        self:createChild("FillTransition", {
+            color = Colors.Black,
+            fadeIn = 1, -- Take 1 second to fade in.
+            fadeOut = 1, -- Take 1 second to fade out.,
+            next = "Level2" -- Create the "Level2" scene.
+        })
+        self.props.transitioning = true
+    end
+end
+
+```
