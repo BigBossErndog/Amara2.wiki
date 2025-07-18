@@ -4,7 +4,7 @@
 - [[01] Starting your first project.](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B01%5D-Starting-your-first-project)
 - [[02] Global Helper Objects.](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B02%5D-Global-Helper-Objects)
 - [[03] Creating and Defining Nodes.](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B03%5D-Creating-and-Defining-Nodes)
-- [04] [Loading Assets.](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B04%5D-Loading-Assets)
+- [[04] Loading Assets.](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B04%5D-Loading-Assets)
 - [05] Scenes and Cameras.
 - [06] Sprites and animations.
 - [07] Actions and Tweens.
