@@ -106,7 +106,7 @@ onUpdate = function(self)
             fadeIn = 1, -- Take 1 second to fade in.
             fadeOut = 1, -- Take 1 second to fade out.,
             interim = 0.5, -- Pause for half a second before switching scene.
-            next = "Level2" -- Create the "Level2" scene.
+            next = "Level2" -- Create the "Level2" scene, assuming you've already loaded it in via Nodes:load().
         })
         self.props.transitioning = true
     end
