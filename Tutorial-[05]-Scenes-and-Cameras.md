@@ -105,6 +105,7 @@ onUpdate = function(self)
             color = Colors.Black,
             fadeIn = 1, -- Take 1 second to fade in.
             fadeOut = 1, -- Take 1 second to fade out.,
+            interim = 0.5, -- Pause for half a second before switching scene.
             next = "Level2" -- Create the "Level2" scene.
         })
         self.props.transitioning = true
