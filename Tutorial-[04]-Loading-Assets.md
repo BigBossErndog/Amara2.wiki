@@ -38,14 +38,16 @@ You can set the Loader ```loadRate``` to define how many assets to load per fram
 onPreload = function(self)
     self.load:font("myFont", "myFont.ttf", 10) -- Blocks the program while loading "myFont.ttf", pixel size 10.
 
-    self:createChild("Text", { -- Yes, you can still create child nodes from onPreload
+    local loadText = self:createChild("Text", { -- Yes, you can still create child nodes from onPreload
         id = "loadProgressText",
         font = "myFont",
         text = "0%"
     })
 
-    self.load:whenDone(function(self) -- Fires when loading is complete.
-        self:getChild("loadProgressText"):destroy() -- Clean up, remove loading text
+    self.load:onLoadProgress(function(self, progress)
+        -- onLoadProgress() fires every time an asset is loaded.
+        -- Gives you the load progress in the range 0 to 1.
+        loadText:setText(math.floor(progress * 100), "%") -- Set the text to 0% to 100% showing progress.
     end)
 
     self.load.loadRate = 5 
@@ -55,6 +57,10 @@ onPreload = function(self)
     self.load:tilemap("level1", "level1.tmx") -- loads "assets/level1.tmx", a tilemap made with Tiled.
     self.load:spritesheet("playerSprite", "playerSprite.png")
     -- etc, keep loading from here.
+
+    self.load:whenDone(function(self) -- Fires when loading is complete.
+        self:getChild("loadProgressText"):destroy() -- Clean up, remove loading text
+    end)
 end
 
 onCreate = function(self)
