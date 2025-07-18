@@ -1,6 +1,6 @@
 ## Scenes
 
-While you could add nodes directly to your world and structure your game from there, a fantastic way to structure your game is by using Scenes! 
+While you could add nodes directly to your world and structure your game from there, but a fantastic way to structure your game is by using Scenes! 
 
 You can define the ```onPreload()```, ```onCreate()```, ```onUpdate()``` and ```onDestroy()``` function like any other node.
 
