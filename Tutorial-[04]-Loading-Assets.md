@@ -2,6 +2,8 @@
 
 You access the loader from any node via ```self.load``` and call the relevant functions to load the type of asset you want. It is typical to do this from ```onPreload``` from any node.
 
+Assets you load from one node is shared with all nodes within the same world.
+
 The most common asset type you'll need to load into your game is an ```image```. E.g.
 
 ```lua
