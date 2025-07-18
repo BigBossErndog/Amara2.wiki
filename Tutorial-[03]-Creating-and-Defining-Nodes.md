@@ -120,4 +120,4 @@ end
 
 This works when you put custom functions in the definition tables of your custom nodes too!
 
-Click here for Tutorial [04] Loading Assets
+[Click here for Tutorial [04] Loading Assets](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B04%5D-Loading-Assets)
