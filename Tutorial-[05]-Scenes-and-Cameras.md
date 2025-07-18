@@ -79,3 +79,15 @@ self.camera.scrollY = playerSprite.y
 -- Alternatively you can make the camera focus on any node.
 self.camera:focusOn(playerSprite)
 ```
+
+You can also tween the ```scrollX``` and ```scrollY``` to move the camera. We will be learning more about tweening in a future tutorial.
+
+```lua
+self.camera.tween:to({
+    scrollX = playerSprite.x,
+    scrollY = playerSprite.y,
+    duration = 1,
+    ease = Ease.SineInOut
+})
+--- This will glide the camera to the player's position in one second.
+```
