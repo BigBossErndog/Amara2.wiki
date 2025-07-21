@@ -24,3 +24,18 @@ onCreate = function(self)
     })
 end
 ```
+
+## Frames and Animation
+
+If you're using a spritesheet, you can set the frame for your sprite.
+The first frame in the top left starts at 1.
+
+``` lua
+onCreate = function(self)
+    local mySprite = self:createChild("Sprite", {
+        texture = "mySpritesheet",
+        frame = 2 -- Set to the 2nd frame.
+    })
+
+    mySprite.frame = 3 -- Set to the 3rd frame.
+end,
