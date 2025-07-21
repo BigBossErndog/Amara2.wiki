@@ -8,7 +8,7 @@ For example, in your ```Scene``` or ```World``` definition table:
 
 ```lua
 onPreload = function(self)
-    -- This will look for "assets/textures/myImage.png"
+    -- This will look for "assets/textures/myImage.png".
     self.load:image("myImage", "textures/myImage.png")
 
     -- This will look for "textures/mySpritesheet.png" and split it into 32x32 pixel frames.
