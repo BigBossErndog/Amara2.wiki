@@ -53,6 +53,8 @@ onPreload = function(self)
         key = "waveHello",
 
         texture = "myPlayerSpritesheet",
+
+        -- For the same animation across multiple textures:
         -- textures = { "spritesheet1", "spritesheet2", "spritesheet3" },
 
         frames = { 1, 2, 3, 4 },
@@ -65,6 +67,9 @@ onPreload = function(self)
        startFrame = 1,
        numFrames = 4
     })
+
+    -- Load a texture in before or after creating animation.
+    self.load:spritesheet("myPlayerSpritesheet", "player/myPlayerSpritesheet.png", 64, 32)
 end,
 ```
 
