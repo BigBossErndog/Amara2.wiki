@@ -41,7 +41,7 @@ onCreate = function(self)
 end,
 ```
 
-You will also want to animate your sprites! You can do so from wherever in your program.
+You will also want to animate your sprites! You can do so from wherever in your program, and will be accessible from anywhere in the world.
 
 You can even create animations before you load the spritesheets they are for. 
 They will work for any spritesheet with that name, so if you decide to load in a different texture and swap out under the same name the same animation will without you needing to do anything!
