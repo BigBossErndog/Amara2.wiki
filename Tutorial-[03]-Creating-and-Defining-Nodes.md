@@ -21,14 +21,18 @@ onCreate = function(self)
         texture = "mySpritesheet",
 
         sayHello = function(self)
-            print("Hello from", self.id, "!")
+            print("Hello from " .. self.id .. "!")
         end
     })
 
     local mySprite2 = mySprite1:createChild("Sprite", {
         id = "MySprite2",
         texture = "mySpritesheet",
-        x = 100
+        x = 100,
+
+        sayBye = function(self)
+            print("Bye from " .. self.id .. "!")
+        end
     })
     
     -- mySprite2 is now attached to mySprite1!
@@ -44,6 +48,10 @@ onUpdate = function(self)
     if Keyboard:justPressed(Key.Space) then
         local sprite1 = self:getChild("MySprite1")
         sprite1.func:sayHello() -- Prints "Hello from MySprite1!"
+        
+        -- Getting the child of a child.
+        local sprite2 = self:getChild("MySprite1/MySprite2")
+        sprite2.func:sayBye() -- Prints "Bye from MySprite2!"
     end
 end
 ```
