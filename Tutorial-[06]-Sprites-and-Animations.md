@@ -39,3 +39,45 @@ onCreate = function(self)
 
     mySprite.frame = 3 -- Set to the 3rd frame.
 end,
+```
+
+You will also want to animate your sprites! You can do so from wherever in your program.
+
+You can even create animations before you load the spritesheets they are for. 
+They will work for any spritesheet with that name, so if you decide to load in a different texture and swap out under the same name the same animation will without you needing to do anything!
+
+```lua
+onPreload = function(self)
+    self.load.animation({
+        -- First set a key:
+        key = "waveHello",
+
+        texture = "myPlayerSpritesheet",
+        -- textures = { "spritesheet1", "spritesheet2", "spritesheet3" },
+
+        frames = { 1, 2, 3, 4 },
+
+       -- Or you can do the following:
+       startFrame = 1,
+       endFrame = 4,
+
+       -- Or even:
+       startFrame = 1,
+       numFrames = 4
+    })
+end,
+```
+
+Then you would use the animations on your sprites:
+
+```lua
+onCreate = function(self)
+    local mySprite = self:createChild("Sprite", {
+        texture = "mySpritesheet",
+
+        animation = "waveHello" -- set initial animation.
+    })
+
+    mySprite:animate("waveHello") -- play an animation.
+end,
+```
