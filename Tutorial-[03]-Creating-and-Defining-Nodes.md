@@ -40,7 +40,7 @@ onCreate = function(self)
 end
 ```
 
-You may need to grab your children. You can do so by setting an id for your nodes, as I have above.
+You may need to grab your children. You can do so by setting an ```id``` for your nodes, as I have above.
 The use the ```getChild()``` function to grab those children.
 
 ```lua
