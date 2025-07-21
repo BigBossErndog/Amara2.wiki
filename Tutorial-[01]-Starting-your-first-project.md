@@ -48,6 +48,8 @@ The ```window``` part of your definition table defines the properties of your ga
 
 - ```screenMode``` defines how you game's window is presented. Your options are ```ScreenMode.Windowed```, ```ScreenMode.BorderlessWindowed```, ```ScreenMode.Fullscreen``` and ```ScreenMode.BorderlessFullscreen```.
 
+- ```backgroundColor``` sets the color of the background. You can use the ```Colors``` enum (e.g. ```Colors.Red```, ```Colors.Cyan```) or a hex color string (e.g. ```"#FF0000``` for red).
+
 - ```title``` is used to set the title of your window.
 - There are options for creating a transparent window to create interactive desktop elements such as: ```transparent```, ```alwaysOnTop``` and ```clickThrough``` - all of which are set with ```true``` or ```false```.
 
