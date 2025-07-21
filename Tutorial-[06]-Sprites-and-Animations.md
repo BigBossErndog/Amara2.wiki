@@ -48,7 +48,7 @@ They will work for any spritesheet with that name, so if you decide to load in a
 
 ```lua
 onPreload = function(self)
-    self.load.animation({
+    self.animations:add({
         -- First set a key:
         key = "waveHello",
 
