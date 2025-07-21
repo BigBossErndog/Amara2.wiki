@@ -117,3 +117,6 @@ onUpdate = function(self)
 end
 
 ```
+
+
+[Click here for Tutorial [06] Sprites and Animations](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B06%5D-Sprites-and-Animations)
