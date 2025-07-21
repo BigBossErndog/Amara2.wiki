@@ -86,7 +86,11 @@ You can also tween the ```scrollX``` and ```scrollY``` to move the camera. We wi
 self.camera.tween:to({
     scrollX = playerSprite.x,
     scrollY = playerSprite.y,
-    duration = 1,
+    
+    -- You can do the same for zoom.
+    -- zoom = 2.5,
+
+    duration = 1, -- 1 second duration.
     ease = Ease.SineInOut
 })
 --- This will glide the camera to the player's position in one second.
