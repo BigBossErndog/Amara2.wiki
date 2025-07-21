@@ -7,9 +7,9 @@ If you need any help, I'm available for you to ask questions over in the [Discor
 - [[01] Starting your first project.](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B01%5D-Starting-your-first-project)
 - [[02] Global Helper Objects.](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B02%5D-Global-Helper-Objects)
 - [[03] Creating and Defining Nodes.](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B03%5D-Creating-and-Defining-Nodes)
-- [04] Loading Assets.
-- [05] Scenes and Cameras.
-- [06] Sprites and animations.
+- [[04] Loading Assets.](https://github.com/BigBossErndog/Amara2/releases/tag/v0.1.2-alpha)
+- [[05] Scenes and Cameras.](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B05%5D-Scenes-and-Cameras)
+- [[06] Sprites and animations.](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B06%5D-Sprites-and-Animations)
 - [07] Actions and Tweens.
 - [08] Text and text manipulation.
 - [09] Audio system.
