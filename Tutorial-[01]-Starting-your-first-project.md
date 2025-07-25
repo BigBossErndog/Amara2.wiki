@@ -6,7 +6,7 @@ Upon creating a new project (provided you linked a code editor to Amara2) you wi
 ```lua
 -- Welcome to your new world
 
-return Creator:createWorld({
+Creator:createWorld({
     -- This is your definition table.
     window = {
         width = 640,
