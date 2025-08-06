@@ -59,13 +59,17 @@ onPreload = function(self)
 
         frames = { 1, 2, 3, 4 },
 
-       -- Or you can do the following:
-       startFrame = 1,
-       endFrame = 4,
+        -- Or you can do the following:
+        startFrame = 1,
+        endFrame = 4,
 
-       -- Or even:
-       startFrame = 1,
-       numFrames = 4
+        -- Or even:
+        startFrame = 1,
+        numFrames = 4,
+
+        frameRate = 12 -- In frames per second.
+
+        -- loop = true -- Loops the animation back to start once finished.
     })
 
     -- Load a texture in before or after creating animation.
@@ -86,3 +90,18 @@ onCreate = function(self)
     mySprite:animate("waveHello") -- play an animation.
 end,
 ```
+
+You can also tie a callback to fire once the animation ends (provided the animation isn't looped).
+
+```lua
+onCreate = function(self)
+    local mySprite = self:createChild("Sprite", {
+        texture = "mySpritesheet"
+    })
+    mySprite:animate("waveHello"):whenDone(function(self)
+        self:animate("dance") -- Sprite will wave hello and then dance.
+    end)
+end
+```
+
+[Click here for Tutorial [07] Actions and Tweens](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B07%5D-Actions-and-Tweens)
