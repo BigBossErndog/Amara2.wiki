@@ -33,7 +33,7 @@ Nodes:define("Left2Right", "Action", {
     end,
 
     onAct = function(actor, self, deltaTime)
-        actor.x = 10 * deltaTime -- Moves right by 2 pixels a second.
+        actor.x = 10 * deltaTime -- Moves right by 10 pixels a second.
         if actor.x >= actor.world.right then
             self:complete()
         end
