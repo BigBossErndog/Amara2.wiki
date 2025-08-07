@@ -9,7 +9,12 @@ mySprite:animate("waveHello")
 This is just short form for:
 ```lua
 mySprite:createChild("Animation", {
-    Key = "waveHello"
+    key = "waveHello"
 })
 ```
+
+You can create your own Actions to make repeatable behaviors.
+
+For Actions you use the functions ```onPrepare```, ```onAct``` and ```onComplete```.
+
 ## Tweens
