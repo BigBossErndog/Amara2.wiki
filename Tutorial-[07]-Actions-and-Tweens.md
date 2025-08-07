@@ -51,4 +51,31 @@ Nodes:define("Left2Right", "Action", {
 })
 ```
 
+You can then use this new Action as so:
+
+```lua
+onCreate = function(self)
+    local myRectangle = self:createChild("FillRect", {
+        width = 32,
+        height = 32,
+        color = Colors.Blue
+    })
+    
+    myRectangle:createChild("Left2Right", {
+        -- Overriding the onComplete function.
+        onComplete = function(self)
+            -- Now it will spin 360 degrees instead of fading out.
+            self.tween:to({
+                rotation = math.rad(360) -- Convert to radians first.,
+                duration = 0.5
+                ease = Ease.SineInOut 
+            })
+        end
+    })
+
+    -- Or you can just used as is:
+    -- myRectangle:createChild("Left2Right")
+end
+```
+
 ## Tweens
