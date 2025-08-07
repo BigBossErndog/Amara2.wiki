@@ -4,7 +4,7 @@ Actions are Nodes used for repeatable behaviors. You've already been exposed to 
 For example:
 ```lua
 mySprite:animate("waveHello")
-```
+```lua
 This is just short form for:
 ```
 mySprite:createChild("Animation", {
