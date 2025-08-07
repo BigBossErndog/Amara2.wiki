@@ -1,6 +1,7 @@
 ## Actions
 
 Actions are Nodes used for repeatable behaviors. You've already been exposed to one: ```Animation```.
+
 For example:
 ```lua
 mySprite:animate("waveHello")
