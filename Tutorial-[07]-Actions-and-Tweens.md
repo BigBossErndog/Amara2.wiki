@@ -66,7 +66,7 @@ onCreate = function(self)
         onComplete = function(self)
             -- Now it will spin 360 degrees instead of fading out.
             self.tween:to({
-                rotation = math.rad(360) -- Convert to radians first.,
+                rotation = self.rotation + math.rad(360) -- Convert to radians first.,
                 duration = 0.5
                 ease = Ease.SineInOut 
             })
