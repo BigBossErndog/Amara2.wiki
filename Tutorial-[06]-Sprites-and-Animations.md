@@ -67,9 +67,9 @@ onPreload = function(self)
         startFrame = 1,
         numFrames = 4,
 
-        frameRate = 12 -- In frames per second.
+        frameRate = 12, -- In frames per second.
 
-        loop = true -- Loops the animation back to start once finished, forever.
+        loop = true, -- Loops the animation back to start once finished, forever.
         -- or 
         repeats = 3 -- Sets the number of times the animation will repeat.
     })
