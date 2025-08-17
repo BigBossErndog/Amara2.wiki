@@ -69,7 +69,9 @@ onPreload = function(self)
 
         frameRate = 12 -- In frames per second.
 
-        -- loop = true -- Loops the animation back to start once finished.
+        loop = true -- Loops the animation back to start once finished, forever.
+        -- or 
+        repeats = 3 -- Sets the number of times the animation will repeat.
     })
 
     -- Load a texture in before or after creating animation.
@@ -88,6 +90,9 @@ onCreate = function(self)
     })
 
     mySprite:animate("waveHello") -- play an animation.
+
+    -- You can also do:
+    mySprite.animation = "waveHello"
 end,
 ```
 
