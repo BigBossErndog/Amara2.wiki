@@ -75,6 +75,7 @@ onPreload = function(self)
         repeats = 3 -- Sets the number of times the animation will repeat.
     })
 
+    -- You can also create single frame animations if you want to assign a string key to a frame.
     self.animations:add({
         key = "squat",
         texture = "myPlayerSpritesheet",
