@@ -48,6 +48,7 @@ They will work for any spritesheet with that name, so if you decide to load in a
 
 ```lua
 onPreload = function(self)
+    -- Add your animation before or after the spritesheet it is for is even loaded in!
     self.animations:add({
         -- First set a key:
         key = "waveHello",
@@ -72,6 +73,12 @@ onPreload = function(self)
         loop = true, -- Loops the animation back to start once finished, forever.
         -- or 
         repeats = 3 -- Sets the number of times the animation will repeat.
+    })
+
+    self.animations:add({
+        key = "squat",
+        texture = "myPlayerSpritesheet",
+        frame = 5
     })
 
     -- Load a texture in before or after creating animation.
