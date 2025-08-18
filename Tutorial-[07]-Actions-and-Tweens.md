@@ -153,4 +153,4 @@ end
 
 Experiment with tweening many different Node properties! (Also report if any are causing crashes :D)
 
-[Click here for Tutorial [08] Text and text manipulation](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B07%5D-Actions-and-Tweens)
+[Click here for Tutorial [08] Text and text manipulation](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B08%5D-Text-and-text-manipulation)
