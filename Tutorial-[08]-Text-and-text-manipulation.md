@@ -30,7 +30,7 @@ onCreate = function(self)
     local myText = self:createChild("Text", {
         font = "myFont",
         text = "Hello World!",
-        color = Colors.Black
+        color = Colors.Black -- Set color to black
     })
     
     -- Use a hex color string to have fine control over the color.
