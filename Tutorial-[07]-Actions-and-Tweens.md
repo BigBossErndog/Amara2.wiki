@@ -26,7 +26,7 @@ Here is an example of an Action that moves a Node from the left of the screen to
 ```lua
 Nodes:define("Left2Right", "Action", {
     onPrepare = function(actor, self)
-        -- unlike other nodes, the first argument refers to the 'actor' the Action is tied to.
+        -- unlike other functions, the first argument of Action functions refers to the 'actor' the Action is tied to.
         -- The second argument refers to the Action itself.
 
         actor.x = actor.world.left -- Go to the left of the world
