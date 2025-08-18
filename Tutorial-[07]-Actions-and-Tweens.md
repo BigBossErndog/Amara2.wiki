@@ -114,14 +114,17 @@ You tween almost everything, such as the ```width``` or ```height``` of FillRect
 
 ```lua
 if Keyboard:justPressed(Key.Space) then
+    -- This tweens the background from red to green.
     self.world.tween:to({
         backgroundColor = Colors.Red,
         duration = 2.5
     }):to({ -- You can even chain tweens like this!
-        backgroundColor = "#ff00ff" -- Use a hex string for fine control over the color.
+        backgroundColor = "#00ff00" -- Use a hex string for fine control over the color.
         duration = 1
     })
 end
 ```
 
+Experiment with tweening many different Node properties! (Also report if any are causing crashes :D)
 
+[Click here for Tutorial [08] Text and text manipulation](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B07%5D-Actions-and-Tweens)
