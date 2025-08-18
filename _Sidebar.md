@@ -8,7 +8,7 @@
 - [[04] Loading Assets.](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B04%5D-Loading-Assets)
 - [[05] Scenes and Cameras.](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B05%5D-Scenes-and-Cameras)
 - [[06] Sprites and animations.](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B06%5D-Sprites-and-Animations)
-- [07] Actions and Tweens.
+- [[07] Actions and Tweens.](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B07%5D-Actions-and-Tweens)
 - [08] Text and text manipulation.
 - [09] Audio (Sounds and Music).
 - [10] Controls (Keyboard and Gamepads)
