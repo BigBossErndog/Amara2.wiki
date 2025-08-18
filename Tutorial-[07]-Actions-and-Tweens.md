@@ -125,6 +125,32 @@ if Keyboard:justPressed(Key.Space) then
 end
 ```
 
+Tweens are convenient because you can put functions like ```onComplete``` and ```onProgress``` in the tween table.
+
+```lua
+onCreate = function(self)
+    local mySprite = self:createChild("Sprite",
+        texture = "mySpritesheet"
+    })
+    
+    mySprite.tween:to({
+        tint = Colors.Red, -- Slowly make the sprite tinted red.
+        duration = 1,
+        
+        onProgress = function(actor, self, progress, deltaTime)
+            -- onProgress fires every frame.
+            -- The third argument 'progress' is a number from 0 to 1.
+            
+            print(actor.color) -- Lets just print to see what color the sprite is at.
+        end,
+
+        onComplete = function(actor, self)
+            actor:destroy() -- Become red and die!
+        end
+    })
+end
+```
+
 Experiment with tweening many different Node properties! (Also report if any are causing crashes :D)
 
 [Click here for Tutorial [08] Text and text manipulation](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B07%5D-Actions-and-Tweens)
