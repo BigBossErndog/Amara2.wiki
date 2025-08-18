@@ -79,3 +79,37 @@ end
 ```
 
 ## Tweens
+Tweens are Actions which transition a Node property from one value to another.
+
+For example, here is a tween making a sprite go from the left of the screen to the right of the screen.
+
+```lua
+sprite.x = self.world.left -- Put the sprite at the left of the screen
+
+-- In the span of 1 second, move the sprite from the left to the right of the screen.
+sprite.tween:to({
+    x = self.world.right,
+    duration = 1
+})
+```
+
+### Ease
+Ease dictates the rate a tween will transition a property over time.
+You can refer to this website for all the different kinds of eases (all of them are supported in-engine): https://easings.net/
+
+For example, using ```Ease.SineInOut``` will make a tween accelerate at the start and decelerate towards the end, resulting in a very smooth movement.
+
+```lua
+sprite.x = self.world.left
+
+sprite.tween:to({
+    x = self.world.right,
+    duration = 1,
+    ease = Ease.SineInOut
+})
+-- very smooth!
+```
+
+You tween almost everything, such as the ```width``` or ```height``` of FillRect, or even the ```color``` of the background!
+
+Experiment with all the different 
