@@ -110,6 +110,18 @@ sprite.tween:to({
 -- very smooth!
 ```
 
-You tween almost everything, such as the ```width``` or ```height``` of FillRect, or even the ```color``` of the background!
+You tween almost everything, such as the ```width``` or ```height``` of FillRect, or even the ```backgroundColor``` of the bworld!
 
-Experiment with all the different 
+```lua
+if Keyboard:justPressed(Key.Space) then
+    self.world.tween:to({
+        backgroundColor = Colors.Red,
+        duration = 2.5
+    }):to({ -- You can even chain tweens like this!
+        backgroundColor = "#ff00ff" -- Use a hex string for fine control over the color.
+        duration = 1
+    })
+end
+```
+
+
