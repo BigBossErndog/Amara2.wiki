@@ -116,3 +116,6 @@ myText.text = "This is an obvious {hint}HINT{end}!" -- targets the word 'HINT' o
 -- Or you can do this to set the manipulator for the entire text.
 myText.manipulator = "hint"
 ```
+
+
+[Click here for Tutorial [09] (Sounds and Music)](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B09%5D-Audio-(Sounds-and-Music))
