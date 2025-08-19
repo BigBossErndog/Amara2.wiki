@@ -30,8 +30,10 @@ Then add it to the AudioMaster as a child:
 ```lua
 onCreate = function(self)
     Local myAudio = self.audio:createChild("Audio", {
-        id = "myAudio", -- Give it an ID to easily access it via self.audio:getChild("myAudio")
-        audio = "myAudio",
+        audio = "myAudioAsset",
+        -- By default the node will take the ID of the asset "myAudioAsset." 
+        -- Give it an ID to access it via a different key, e.g. self.audio:getChild("myAudio")
+        id = "myAudio",
         volume = 0.8 -- 0 to 1, default 1
         loop = true -- If you'd like to loop it.
     })
@@ -57,4 +59,43 @@ myAudio.tween:to({
 
 ```
 
+## AudioGroup
+
+You can group up your audio, for example if you wanted to split up music and sound effects.
+
+AudioMaster itself is a type of AudioGroup. All you new audio must be created as children for the group you intend them to be a part of.
+
+For example:
+
+```lua
+onCreate = function(self)
+    local musicGroup = self.audio:createChild("AudioGroup", {
+        id = "music" -- Make sure to set a key for easy access.
+    })
+
+    musicGroup:createChild("Audio", { -- Add audio to your newly created group.
+        audio = "myMusic"
+    })
+
+    local sfxGroup = self.audio:createChild("AudioGroup", {
+        id = "sfx"
+    })
+
+    sfxGroup:createChild("Audio", {
+        audio = "jumpSFX"
+    })
+
+    -- To play a sound you must refer to the entire path to the sound.
+    -- e.g.
+    self.audio:play("sfx/jumpSFX")
+end
+```
+
+You can also add AudioGroups within AudioGroups, in case you'd like to make use of that.
+
+Here is various stuff you can do with AudioGroups:
+
+```lua
+
+```
 
