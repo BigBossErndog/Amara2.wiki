@@ -10,7 +10,7 @@
 - [[06] Sprites and animations.](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B06%5D-Sprites-and-Animations)
 - [[07] Actions and Tweens.](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B07%5D-Actions-and-Tweens)
 - [[08] Text and text manipulation.](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B08%5D-Text-and-text-manipulation)
-- [09] Audio (Sounds and Music).
+- [[09] Audio (Sounds and Music).](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B09%5D-Audio-(Sounds-and-Music))
 - [10] Controls (Keyboard and Gamepads)
 - [11] Node Input (clicking and hovering).
 - [12] A crash course on making GUI.
