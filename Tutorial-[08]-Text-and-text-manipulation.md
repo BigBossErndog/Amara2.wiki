@@ -102,12 +102,13 @@ myText:setManipulator("hint", function(index, time, character)
     return {
         color = Colors.Yellow,
         offsetY = math.random() * 2 - 1 -- Float number between -1 and 1,
-        offsetY = math,.random() * 2 - 1 -- Float number between -1 and 1
+        offsetY = math.random() * 2 - 1 -- Float number between -1 and 1,
+        alpha = (math.sin(time * 10) + 1) / 2 -- Fades from 0 to 1
     }
 end)
 ```
 
-This manipulator will cause the text to become yellow and shake around.
+This manipulator will cause the text to become yellow and shake around, and fade in and out.
 You can then you can use it like so:
 
 ```lua
