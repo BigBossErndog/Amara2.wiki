@@ -103,7 +103,7 @@ myText:setManipulator("hint", function(index, time, character)
         color = Colors.Yellow,
         offsetY = math.random() * 2 - 1 -- Float number between -1 and 1,
         offsetY = math.random() * 2 - 1 -- Float number between -1 and 1,
-        alpha = (math.sin(time * 10) + 1) / 2 -- Fades from 0 to 1
+        alpha = (math.sin(time * 10) + 1) / 2 -- Fades from 0 to 1, and back again repeatedly.
     }
 end)
 ```
