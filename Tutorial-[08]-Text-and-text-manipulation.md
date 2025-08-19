@@ -109,6 +109,7 @@ end)
 ```
 
 This manipulator will cause the text to become yellow and shake around, and fade in and out.
+
 You can then you can use it like so:
 
 ```lua
