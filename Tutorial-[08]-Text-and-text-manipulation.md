@@ -107,10 +107,11 @@ myText:setManipulator("hint", function(index, time, character)
 end)
 ```
 
-Then you can use it like so:
+This manipulator will cause the text to become yellow and shake around.
+You can then you can use it like so:
 
 ```lua
-myText.text = "This is an obvious {hint}HINT{end}!"
+myText.text = "This is an obvious {hint}HINT{end}!" -- targets the word 'HINT' only.
 
 -- Or you can do this to set the manipulator for the entire text.
 myText.manipulator = "hint"
