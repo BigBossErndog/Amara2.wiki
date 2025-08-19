@@ -65,8 +65,9 @@ myText:autoProgress({
     skipCondition = function(myTextNode, selfProgressAction)
         -- If space is pressed while progressing, skip to the end.
         if Keyboard:justPressed(Key.Space) then
-            selfProgressAction:skip()
+            return true
         end
+        return false
     end
 })
 ```
