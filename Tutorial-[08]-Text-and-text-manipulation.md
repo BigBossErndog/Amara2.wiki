@@ -86,3 +86,32 @@ You directly enter tags within the string of text:
 ```lua
 myText.text = "This is {color="red"}Red{end}" -- The 'Red' part will be colored red.
 ```
+
+But you can also use a text manipulator for greater control!
+
+Text manipulators are functions which act on each characer of a Text.
+
+```lua
+-- This manipulator produces text
+myText:setManipulator("hint", function(index, time, character)
+    -- 'index' gives the index of the character.
+    -- 'time' gives the current lifetime of the Text.
+    -- 'character' gives the character itself, e.g. 'A'
+
+    -- return a table detailing what to do with the character.
+    return {
+        color = Colors.Yellow,
+        offsetY = math.random() * 2 - 1 -- Float number between -1 and 1,
+        offsetY = math,.random() * 2 - 1 -- Float number between -1 and 1
+    }
+end)
+```
+
+Then you can use it like so:
+
+```lua
+myText.text = "This is an obvious {hint}HINT{end}!"
+
+-- Or you can do this to set the manipulator for the entire text.
+myText.manipulator = "hint"
+```
