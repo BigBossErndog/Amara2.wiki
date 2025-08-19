@@ -84,5 +84,5 @@ You can manipulate text in various ways.
 You directly enter tags within the string of text:
 
 ```lua
-myText.text = "This is {color = "red"}Red{end}" -- The 'Red' part will be colored red.
+myText.text = "This is {color="red"}Red{end}" -- The 'Red' part will be colored red.
 ```
