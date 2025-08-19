@@ -20,6 +20,8 @@ onCreate = function(self)
         font = "myFont",
         text = "Hello World!"
     })
+
+    myText.text = "This is awesome!" -- Change the text shown.
 end
 ```
 
