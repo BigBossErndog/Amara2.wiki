@@ -38,4 +38,36 @@ onCreate = function(self)
 end
 ```
 
+## Text Progress
+
+You can access and set the ```progress``` property to determine how many characters are showing. 
+
+This doesn't affect word wrap, so it is a clean way to handle text showing character by character for dialogue boxes.
+
+```lua
+myText.progress = 3
+
+myText:progressText(4) -- show 4 more characters.
+```
+
+There is also an ```AutoProgress``` Action which you can use to handle text progression.
+
+```lua
+myText:autoProgress(10) -- auto progress at a rate of 10 characters per second.
+
+-- Or pass a table for more options.
+myText:autoProgress({
+    speed = 10 -- progress at a rate of 10 characters per second.
+    start = 2 -- start from the 2nd character.
+    until = 18 -- Progress and stop at the 18th character.
+    skipCondition = function(myTextNode, selfProgressAction)
+        -- If space is pressed while progressing, skip to the end.
+        if Keyboard:justPressed(Key.Space) then
+            selfProgressAction:skip()
+        end
+    end
+})
+```
+
 ## Text Manipulation
+
