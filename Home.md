@@ -9,6 +9,9 @@ Welcome to the Amara2 wiki!
 If you or any others create your own tutorials or documentation, please let me know!
 I'd love to add them to this page!
 
+
+## Contact Me
+
 Contact me (Ernest Placido) at:
 - https://x.com/ErnestPlacido
 - contact.bigbosserndog@gmail.com
