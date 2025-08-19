@@ -92,7 +92,7 @@ But you can also use a text manipulator for greater control!
 Text manipulators are functions which act on each characer of a Text.
 
 ```lua
--- This manipulator produces text
+-- Sets to the key 'hint'
 myText:setManipulator("hint", function(index, time, character)
     -- 'index' gives the index of the character.
     -- 'time' gives the current lifetime of the Text.
