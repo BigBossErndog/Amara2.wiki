@@ -76,7 +76,7 @@ onCreate = function(self)
     })
 
     -- Or you can just used as is:
-    -- myRectangle:createChild("Left2Right")
+    myRectangle:createChild("Left2Right")
 end
 ```
 
