@@ -37,6 +37,12 @@ onCreate = function(self)
     
     -- Use a hex color string to have fine control over the color.
     myText.color = "#00ff00" -- green
+
+    -- Or just use a string, supports basic colors.
+    myText.color = "red"
+
+    -- Using the Colors enum is still the most performant way though.
+    myText.color = Colors.Blue
 end
 ```
 
@@ -63,8 +69,8 @@ myText:autoProgress({
     start = 2 -- start from the 2nd character.
     progressUntil = 18 -- Progress and stop at the 18th character.
     skipCondition = function(myTextNode, selfProgressAction)
-        -- If space is pressed while progressing, skip to the end.
         if Keyboard:justPressed(Key.Space) then
+            -- If space is pressed while progressing, skip to the end.
             return true
         end
         return false
@@ -74,3 +80,9 @@ myText:autoProgress({
 
 ## Text Manipulation
 
+You can manipulate text in various ways. 
+You directly enter tags within the string of text:
+
+```lua
+myText.text = "This is {color = "red"}Red{end}" -- The 'Red' part will be colored red.
+```
