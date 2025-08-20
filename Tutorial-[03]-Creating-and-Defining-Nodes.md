@@ -41,17 +41,20 @@ end
 ```
 
 You may need to grab your children. You can do so by setting an ```id``` for your nodes, as I have above.
-The use the ```getChild()``` function to grab those children.
+Then you use the ```children``` property, which is a table array containing all of a node's child nodes.
 
 ```lua
 onUpdate = function(self)
     if Keyboard:justPressed(Key.Space) then
-        local sprite1 = self:getChild("MySprite1")
+        local sprite1 = self.children["MySprite1"]
         sprite1.func:sayHello() -- Prints "Hello from MySprite1!"
         
         -- Getting the child of a child.
-        local sprite2 = self:getChild("MySprite1/MySprite2")
+        local sprite2 = self.children["MySprite1/MySprite2"]
         sprite2.func:sayBye() -- Prints "Bye from MySprite2!"
+        
+        -- Get a child by index.
+        sprite1 = self.children[1] -- First child, index starts at 1
     end
 end
 ```
@@ -139,7 +142,7 @@ You would then access your custom function like this:
 ```lua
 onUpdate = function(self)
     if Keyboard:justPressed(Key.Space) then
-        local sprite = self:getChild("fadingSprite")
+        local sprite = self.children["fadingSprite"]
         sprite.func:fadeOut() -- Access your custom function with node.func
     end
 end
