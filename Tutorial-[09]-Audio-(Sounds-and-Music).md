@@ -96,6 +96,20 @@ You can also add AudioGroups within AudioGroups, in case you'd like to make use 
 Here is various stuff you can do with AudioGroups:
 
 ```lua
+Local group = self:createChild("AudioGroup", {
+    id = "myGroup"
+})
 
+group:stop() -- stops any playing audio within the group.
+
+group:pause() -- Pause all sounds within the group.
+
+group:resume() -- Resume paused when the group is paused.
+
+group:play("id") -- Play sound within the group with given ID.
+
+group:stop("id") -- Stop sound within the group with given ID.
+
+group.volume = 0.5 -- Sets volume of group to 50%, stacks on top of the volumes of individual sounds.
 ```
 
