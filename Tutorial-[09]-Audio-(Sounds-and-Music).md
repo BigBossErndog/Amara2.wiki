@@ -29,7 +29,7 @@ Then add it to the AudioMaster as a child:
 
 ```lua
 onCreate = function(self)
-    Local myAudio = self.audio:createChild("Audio", {
+    local myAudio = self.audio:createChild("Audio", {
         audio = "myAudioAsset",
         -- By default the node will take the ID of the asset "myAudioAsset." 
         -- Give it an ID to access it via a different key, e.g. self.audio:getChild("myAudio")
@@ -96,7 +96,7 @@ You can also add AudioGroups within AudioGroups, in case you'd like to make use 
 Here is various stuff you can do with AudioGroups:
 
 ```lua
-Local group = self:createChild("AudioGroup", {
+local group = self:createChild("AudioGroup", {
     id = "myGroup"
 })
 
@@ -113,3 +113,35 @@ group:stop("id") -- Stop sound within the group with given ID.
 group.volume = 0.5 -- Sets volume of group to 50%, stacks on top of the volumes of individual sounds.
 ```
 
+## AudioPool
+
+Audio are single channel, they can only play once at a time. The sound must finish before you can play it again. If you have a sound that plays repeatedly that may overlap then you can use an AudioPool.
+
+```lua
+onCreate = function(self)
+    local audioPool = self.audio:createChild("AudioPool", {
+        audio = "mySoundEffect",
+        poolSize = 8 -- 8 layers of this sound can play at once.
+    })
+
+    audioPool:play()
+
+    self.audio:play("mySoundEffect") -- Will play the AudioPool.
+end
+```
+
+Another use of AudioPools is if you'd like a different sound to play each time. You can add multiple different sounds to an AudioPool, and you can choose to play the sounds in sequential order or random order.
+
+```lua
+onCreate = function(self)
+    local audioPool = self.audio:createChild("AudioPool", {
+        id = "randomSound",
+        audio = { "sfx1", "sfx2", "sfx3" },
+        randomizedOrder = true -- Use this for random order, otherwise sequential in order they are listed.
+    })
+
+    audioPool:play() -- Play random sound.
+    
+    self.audio:play("randomSound") -- Play random sound.
+end
+```
