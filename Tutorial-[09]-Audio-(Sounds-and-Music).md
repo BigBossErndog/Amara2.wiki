@@ -138,7 +138,7 @@ onCreate = function(self)
     local audioPool = self.audio:createChild("AudioPool", {
         id = "randomSound",
         audio = { "sfx1", "sfx2", "sfx3" },
-        randomizedOrder = true -- Use this for random order, otherwise sequential in order they are listed.
+        randomOrder = true -- Use this for random order, otherwise sequential in order they are listed.
     })
 
     audioPool:play() -- Play random sound.
