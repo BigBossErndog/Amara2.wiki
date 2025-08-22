@@ -6,8 +6,9 @@ Amara2 supports wav, ogg and mp3 file types.
 First thing to be aware of is the AudioMaster node, it created automatically as a child of the World.
 You can access it via any node:
 ```lua
+-- Get the AudioMaster.
 node.audio
-self.audio -- common argument from functions.
+self.audio -- common self argument from functions.
 ```
 
 Setting the volume of the AudioMaster will set the volume of all your audio.
