@@ -14,6 +14,9 @@ self.audio -- common self argument from functions.
 Setting the volume of the AudioMaster will set the volume of all your audio.
 ```lua
 self.audio.volume = 0.5 -- half volume in a range of 0 to 1, default 1
+
+-- Use master volume to control overall volume (like a user setting), then use volume for fading in and out.
+self.audio.masterVolume = 1 
 ```
 
 You will be adding all your audio related nodes as children of the AudioMaster.
@@ -35,6 +38,7 @@ onCreate = function(self)
         -- By default the node will take the ID of the asset "myAudioAsset." 
         -- Give it an ID to access it via a different key, e.g. self.audio:getChild("myAudio")
         id = "myAudio",
+        masterVolume = 1,
         volume = 0.8 -- 0 to 1, default 1
         loop = true -- If you'd like to loop it.
     })
