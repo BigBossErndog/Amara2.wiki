@@ -18,4 +18,19 @@ if Keyboard:justReleased(Key.Z) then
 -- Keyboard:justReleased is true only for the exact moment a key is released.
     player.func:attack()
 end
+
+if Keyboard:timeHeld(Key.X) > 3 then
+    -- Keyboard:timeHeld gets you the amount of time a key is held.
+    player.func:specialAttack()
+end
+
+if Keyboard:justReleased(Key.Left) and Keyboard:timeHeld(Key.Left) < 0.5 then
+    -- This is how to check if the key is just tapped, not held down.
+    player.func:dodgeLeft()
+end
 ```
+
+## Gamepads
+
+Gamepads are a common way players choose to play their games on PC, and mandatory if you're targeting console or Steam Deck.
+Here some examples of how you can use Gamepads:
