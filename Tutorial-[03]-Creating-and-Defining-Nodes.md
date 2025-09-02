@@ -173,8 +173,9 @@ onCreate = function(self)
     })
 end,
 onUpdate = function(self)
+    local player = self.props.player
     if Keyboard:justPressed(Key.Space) then
-        self.props.player.func:jump()
+        player.func:jump()
     end
 end
 ```
