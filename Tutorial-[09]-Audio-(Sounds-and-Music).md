@@ -38,7 +38,6 @@ onCreate = function(self)
         -- By default the node will take the ID of the asset "myAudioAsset." 
         -- Give it an ID to access it via a different key, e.g. self.audio:getChild("myAudio")
         id = "myAudio",
-        masterVolume = 1,
         volume = 0.8 -- 0 to 1, default 1
         loop = true -- If you'd like to loop it.
     })
@@ -76,6 +75,7 @@ For example:
 onCreate = function(self)
     local musicGroup = self.audio:createChild("AudioGroup", {
         id = "music" -- Make sure to set a key for easy access.
+        masterVolume = 0.8 -- Using masterVolume for user setting.
     })
 
     musicGroup:createChild("Audio", { -- Add audio to your newly created group.
