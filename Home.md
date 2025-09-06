@@ -3,6 +3,9 @@ Welcome to the Amara2 wiki!
 ## Tutorials
 - [Tutorials By Ernest Placido](https://github.com/BigBossErndog/Amara2/wiki/Tutorials)
 
+## Games Made With Amara2
+- [Games Page](https://github.com/BigBossErndog/Amara2/wiki/Games-Made-With-Amara2)
+
 ## API Docs
 *TODO*
 
