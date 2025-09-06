@@ -1,7 +1,8 @@
 ## [Home](https://github.com/BigBossErndog/Amara2/wiki)
-- [Wiki homepage.](https://github.com/BigBossErndog/Amara2/wiki)
+- [Wiki Homepage](https://github.com/BigBossErndog/Amara2/wiki)
 
 ## [Games Made With Amara2](https://github.com/BigBossErndog/Amara2/wiki/Games-Made-With-Amara2)
+- [Games Page](https://github.com/BigBossErndog/Amara2/wiki/Games-Made-With-Amara2)
 
 ## [Tutorials By Ernest Placido](https://github.com/BigBossErndog/Amara2/wiki/Tutorials)
 - [[01] Starting your first project](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B01%5D-Starting-your-first-project)
