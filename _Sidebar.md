@@ -18,6 +18,7 @@
 - [11] Node Input (clicking and hovering)
 - [12] A crash course on making GUI
 - [13] Tilemaps (using Tiled)
-- [14] Simple collision physics
-- [15] System and Save Files
-- [16] OpenGL and Shaders
+- [14] Particle Emitter
+- [15] Simple collision physics
+- [16] System and Save Files
+- [17] OpenGL and Shaders
