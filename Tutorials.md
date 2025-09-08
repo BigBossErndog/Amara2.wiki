@@ -17,6 +17,7 @@ If you need any help, I'm available for you to ask questions over in the [Discor
 - [11] Node Input (clicking and hovering).
 - [12] A crash course on making GUI.
 - [13] Tilemaps (using Tiled).
-- [14] Simple collision physics.
-- [15] System.
-- [16] OpenGL and Shaders.
+- [14] Particle Emitter.
+- [15] Simple collision physics.
+- [16] System (File IO).
+- [17] OpenGL and Shaders.
