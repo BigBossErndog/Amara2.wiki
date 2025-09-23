@@ -45,4 +45,16 @@ if Gamepads:getGamepad(2).active then -- Check if the second controller is conne
         player2.func:attack()
     end
 end
+
+Gamepads.onGamepadConnected = function(gamepad) -- Callback is fired when a gamepad is connected.
+    self.get.players[gamepad.index] = self:createChild("Player")
+end
+
+Gamepads.onGamepadDisconnected = function(gamepad)
+    if self.get.players[gamepad.index] then
+        self.get.players[gamepad.index]:destroy()
+        self.get.players[gamepad.index] = nil
+    end
+end
+
 ```
