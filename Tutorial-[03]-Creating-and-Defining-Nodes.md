@@ -10,7 +10,6 @@ onCreate = function(self)
     })
 end
 ```
-Anything you add to the ```get``` member of any node will be kept to be referenced later!
 
 You could then create child nodes of your Sprite. For example, adding sprites to another sprite will attach them to the base sprite and they will all move around and rotate together.
 
@@ -24,7 +23,7 @@ onCreate = function(self)
         end
     })
 
-    self.get.mySprite2 = self.get.mySprite1:createChild("Sprite", {
+    self.get.mySprite1:createChild("Sprite", {
         texture = "mySpritesheet",
         x = 100,
 
@@ -38,25 +37,13 @@ onCreate = function(self)
 end
 ```
 
-## Node Props
+##Node Props
 
-You may want to attach properties to your node. You can use ```props``` for that! 
-
-Any property can be retrieved with the ```get``` member.
+You may want to attach properties to your node. You can use ```props``` for that!
 ```lua
-local myPlayer = self:createChild("Sprite", {
-    props = {
-        health = 100
-    }
+local mySprite = self:createChild("Sprite", {
+    
 })
-
-print(myPlayer.get.health) -- prints "100"
-
-myPlayer.get.health = myPlayer.get.health - 10 -- Remove 10 health
-
-if myPlayer.get.health <= 0 then
-    myPlayer.get.isDead = true -- Adding a new property
-end
 ```
 
 ## Destroying a Node
@@ -72,25 +59,13 @@ end,
 onUpdate = function(self)
     if Keyboard:justPressed(Key.Space) then
         if self.get.mySprite then -- check if 'mySprite' exists
-            mySprite:destroy()
+            self.get.mySprite:destroy()
         end
     end
 end
 ```
 
 Alternatively if you want to deactivate a node (no showing and no updating) without fully destroying it you can call ```deactivate()``` and ```activate()``` instead.
-
-## Retrieving Child Nodes of Child Nodes
-
-Instead of retrieving child nodes in a daisy chain of nodes, use a node path instead.
-```lua
--- Instead of this...
-local getSprite = self.get.mySprite1.get.mySprite2.get.mySprite3.get.mySprite4.get.mySprite5
-
--- Do this:
-local getSprite = self.get["mySprite1/mySprite2/mySprite3/mySprite4/mySprite5"]
--- Much more readable.
-```
 
 ## Defining A Custom Node
 Sometimes you may want to extend the functionality of a Node.
@@ -143,10 +118,6 @@ onCreate = function(self)
             })
         end
     })
-
-    self.get.mySprite.func.sayHello = function(self)
-        print(self.id)
-    end
 end
 ```
 
