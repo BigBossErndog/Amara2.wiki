@@ -30,7 +30,7 @@ Creator:createWorld({
 
     onCreate = function(self)
         -- Typically you'd create stuff here.
-        self:createChild("Text", {
+        self.get.myText = self:createChild("Text", {
             font = "defaultFont",
             text = "Hello World!"
         })
