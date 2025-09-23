@@ -39,11 +39,23 @@ end
 
 ##Node Props
 
-You may want to attach properties to your node. You can use ```props``` for that!
-```lua
-local mySprite = self:createChild("Sprite", {
-    
+You may want to attach properties to your node. You can use ```props``` for that! 
+
+Any property can be retrieved with the ```get``` member.
+
+local myPlayer = self:createChild("Sprite", {
+    props = {
+        health = 100
+    }
 })
+
+print(myPlayer.get.health) -- prints "100"
+
+myPlayer.get.health = myPlayer.get.health - 10 -- Remove 10 health
+
+if myPlayer.get.health <= 0 then
+    myPlayer.get.isDead = true -- Adding a new property
+end
 ```
 
 ## Destroying a Node
