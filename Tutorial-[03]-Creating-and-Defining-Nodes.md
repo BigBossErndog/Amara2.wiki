@@ -8,11 +8,9 @@ onCreate = function(self)
     self.get.mySprite = self:createChild("Sprite", {
         texture = "mySpritesheet"
     })
-
-    print(self.get.mySprite.id) -- Prints "mySprite"
 end
 ```
-Anything you add to the ```get``` member of any node will be kept to be referenced later! It also automatically sets the id of the created node.
+Anything you add to the ```get``` member of any node will be kept to be referenced later!
 
 You could then create child nodes of your Sprite. For example, adding sprites to another sprite will attach them to the base sprite and they will all move around and rotate together.
 
