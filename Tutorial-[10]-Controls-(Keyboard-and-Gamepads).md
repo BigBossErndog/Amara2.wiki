@@ -34,3 +34,15 @@ end
 
 Gamepads are a common way players choose to play their games on PC, and mandatory if you're targeting console or Steam Deck.
 Here some examples of how you can use Gamepads:
+```lua
+if Gamepads:isDown(Button.Up) then
+    -- This checks any gamepad for the up button.
+    player.func:moveUp()
+end
+
+if Gamepads:getGamepad(2).active then -- Check if the second controller is connected.
+    if Gamepads.getGamepad(2):justPressed(Button.A) then
+        player2.func:attack()
+    end
+end
+```
