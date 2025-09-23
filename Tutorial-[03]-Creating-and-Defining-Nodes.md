@@ -23,7 +23,7 @@ onCreate = function(self)
         end
     })
 
-    self.get.mySprite1:createChild("Sprite", {
+    self.get.mySprite2 = self.get.mySprite1:createChild("Sprite", {
         texture = "mySpritesheet",
         x = 100,
 
@@ -37,7 +37,7 @@ onCreate = function(self)
 end
 ```
 
-##Node Props
+## Node Props
 
 You may want to attach properties to your node. You can use ```props``` for that! 
 
@@ -147,7 +147,6 @@ onCreate = function(self)
     self.get.mySprite.func.sayHello = function(self) -- Assign a new function.
         print(self.id)
     end
-end
 end
 ```
 
