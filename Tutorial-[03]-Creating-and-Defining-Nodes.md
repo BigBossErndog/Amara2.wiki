@@ -152,7 +152,7 @@ onCreate = function(self)
         end
     })
 
-    self.get.mySprite.func.sayHello = function(self) -- Assign a new function outside 
+    self.get.mySprite.func.sayHello = function(self) -- Assign a new function outside of definition table.
         print(self.id)
     end
 end
