@@ -5,7 +5,7 @@ For example in your World's ```onCreate``` function you'd create a sprite like t
 
 ```lua
 onCreate = function(self)
-    self:createChild("Sprite", {
+    self.get.mySprite = self:createChild("Sprite", {
         texture = "mySpritesheet"
     })
 end
@@ -15,7 +15,7 @@ You could then create child nodes of your Sprite. For example, adding sprites to
 
 ```lua
 onCreate = function(self)
-    local mySprite1 = self:createChild("Sprite, {
+    self.get.mySprite1 = self:createChild("Sprite, {
         texture = "mySpritesheet",
 
         sayHello = function(self)
@@ -23,7 +23,7 @@ onCreate = function(self)
         end
     })
 
-    local mySprite2 = mySprite1:createChild("Sprite", {
+    self.get.mySprite1:createChild("Sprite", {
         texture = "mySpritesheet",
         x = 100,
 
