@@ -130,6 +130,8 @@ You can also make custom nodes extending from your own custom nodes.
 ## Custom Functions
 
 Often you will want to add custom functions to your nodes. You can do so by adding functions to the definition table!
+
+
 You interact with your custom functions using the node member ```func```.
 
 e.g. *In your World's onCreate()*
