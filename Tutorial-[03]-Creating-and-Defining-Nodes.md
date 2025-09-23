@@ -10,6 +10,7 @@ onCreate = function(self)
     })
 end
 ```
+Anything you add to the ```get``` property of any node will be kept to be referenced later!
 
 You could then create child nodes of your Sprite. For example, adding sprites to another sprite will attach them to the base sprite and they will all move around and rotate together.
 
@@ -37,10 +38,22 @@ onCreate = function(self)
 end
 ```
 
-##Node props and get
+##Node Props
 
 You may want to attach properties to your node. You can use ```props``` for that!
+```lua
+local myPlayer = self:createChild("Sprite", {
+    props = {
+        health = 100
+    }
+})
+print(myPlayer.props.health) -- prints "100"
+myPlayer.props.health = myPlayer.props.health - 10 -- Remove 10 health
 
+if myPlayer.props.health <= 0 then
+    myPlayer.props.isDead = true -- Adding a new property
+end
+```
 
 ## Destroying a Node
 You can destroy a ```Node``` to obliterate it (and also its children) from existence. It will be removed automatically from its parent's list of children, and eventually also removed from memory (so make sure you are no longer referencing it anywhere).
