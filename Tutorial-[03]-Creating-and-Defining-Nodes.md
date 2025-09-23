@@ -136,15 +136,23 @@ e.g. *In your World's onCreate()*
 onCreate = function(self)
     self.get.mySprite = self:createChild("Sprite", {
         texture = "mySpriteTexture",
+
         fadeOut = function(self) -- Custom function to fade a sprite out using a tween.
             self.tween:to({ -- Tween to go from an alpha of 1 to 0 in one second.
                 alpha = 0,
                 duration = 1
             })
+        end,
+        
+        fadeIn = function(self) -- Custom function to fade a sprite out using a tween.
+            self.tween:to({ -- Tween to go from an alpha of 1 to 0 in one second.
+                alpha = 1,
+                duration = 1
+            })
         end
     })
 
-    self.get.mySprite.func.sayHello = function(self) -- Assign a new function.
+    self.get.mySprite.func.sayHello = function(self) -- Assign a new function outside 
         print(self.id)
     end
 end
