@@ -38,7 +38,7 @@ onCreate = function(self)
 end
 ```
 
-##Node Props
+## Node Props
 
 You may want to attach properties to your node. You can use ```props``` for that!
 ```lua
