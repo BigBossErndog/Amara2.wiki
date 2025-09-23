@@ -10,7 +10,7 @@ onCreate = function(self)
     })
 end
 ```
-Anything you add to the ```get``` property of any node will be kept to be referenced later!
+Anything you add to the ```get``` member of any node will be kept to be referenced later!
 
 You could then create child nodes of your Sprite. For example, adding sprites to another sprite will attach them to the base sprite and they will all move around and rotate together.
 
@@ -40,7 +40,9 @@ end
 
 ## Node Props
 
-You may want to attach properties to your node. You can use ```props``` for that!
+You may want to attach properties to your node. You can use ```props``` for that! 
+
+Any property can be retrieved with the ```get``` member.
 ```lua
 local myPlayer = self:createChild("Sprite", {
     props = {
@@ -48,12 +50,12 @@ local myPlayer = self:createChild("Sprite", {
     }
 })
 
-print(myPlayer.props.health) -- prints "100"
+print(myPlayer.get.health) -- prints "100"
 
-myPlayer.props.health = myPlayer.props.health - 10 -- Remove 10 health
+myPlayer.get.health = myPlayer.get.health - 10 -- Remove 10 health
 
-if myPlayer.props.health <= 0 then
-    myPlayer.props.isDead = true -- Adding a new property
+if myPlayer.get.health <= 0 then
+    myPlayer.get.isDead = true -- Adding a new property
 end
 ```
 
