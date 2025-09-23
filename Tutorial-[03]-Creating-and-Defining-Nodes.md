@@ -24,7 +24,7 @@ onCreate = function(self)
         end
     })
 
-    self.get.mySprite1:createChild("Sprite", {
+    self.get.mySprite2 = self.get.mySprite1:createChild("Sprite", {
         texture = "mySpritesheet",
         x = 100,
 
