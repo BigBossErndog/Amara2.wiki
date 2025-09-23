@@ -80,6 +80,18 @@ end
 
 Alternatively if you want to deactivate a node (no showing and no updating) without fully destroying it you can call ```deactivate()``` and ```activate()``` instead.
 
+## Retrieving Child Nodes
+
+Instead of retrieving child nodes in a daisy chain of nodes, use a node path instead.
+```lua
+-- Instead of this...
+local getSprite = self.get.mySprite1.get.mySprite2.get.mySprite3
+
+-- Do this:
+local getSprite = self.get["mySprite1/mySprite2/mySprite3"]
+-- Much more readable.
+```
+
 ## Defining A Custom Node
 Sometimes you may want to extend the functionality of a Node.
 For this you use ```Nodes:define()```. Typically you'd do so in its own ```.lua``` file.
