@@ -80,15 +80,15 @@ end
 
 Alternatively if you want to deactivate a node (no showing and no updating) without fully destroying it you can call ```deactivate()``` and ```activate()``` instead.
 
-## Retrieving Child Nodes
+## Retrieving Child Nodes of Child Nodes
 
 Instead of retrieving child nodes in a daisy chain of nodes, use a node path instead.
 ```lua
 -- Instead of this...
-local getSprite = self.get.mySprite1.get.mySprite2.get.mySprite3
+local getSprite = self.get.mySprite1.get.mySprite2.get.mySprite3.get.mySprite4.get.mySprite5
 
 -- Do this:
-local getSprite = self.get["mySprite1/mySprite2/mySprite3"]
+local getSprite = self.get["mySprite1/mySprite2/mySprite3/mySprite4/mySprite5"]
 -- Much more readable.
 ```
 
