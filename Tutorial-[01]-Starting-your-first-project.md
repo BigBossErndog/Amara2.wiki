@@ -1,3 +1,7 @@
+## Fore message
+Welcome to my tutorial! Hopefully this will get you started with Amara2!
+These tutorials may not cover everything that's available in Amara2, so if there's anything specific you'd like to learn about head over to the [Discord server](https://discord.gg/wEfZN8zGnT) and ask away!
+
 ## Creator:createWorld()
 
 Upon creating a new project (provided you linked a code editor to Amara2) you will be greeted by an ```index.lua``` file that looks like this:
