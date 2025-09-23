@@ -47,7 +47,9 @@ local myPlayer = self:createChild("Sprite", {
         health = 100
     }
 })
+
 print(myPlayer.props.health) -- prints "100"
+
 myPlayer.props.health = myPlayer.props.health - 10 -- Remove 10 health
 
 if myPlayer.props.health <= 0 then
