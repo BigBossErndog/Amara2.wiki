@@ -50,7 +50,7 @@ Gamepads.onGamepadConnected = function(gamepad) -- Callback is fired when a game
     self.get.players[gamepad.index] = self:createChild("Player")
 end
 
-Gamepads.onGamepadDisconnected = function(gamepad)
+Gamepads.onGamepadDisconnected = function(gamepad) -- Callback is fired when a gamepad is disconnected.
     if self.get.players[gamepad.index] then
         self.get.players[gamepad.index]:destroy()
         self.get.players[gamepad.index] = nil
