@@ -143,6 +143,11 @@ onCreate = function(self)
             })
         end
     })
+
+    self.get.mySprite.func.sayHello = function(self) -- Assign a new function.
+        print(self.id)
+    end
+end
 end
 ```
 
