@@ -74,5 +74,4 @@ leftControl:setButtons(Button.DpadLeft) -- Adds the left dpad button on a gamepa
 if Controls:isDown("left") then -- Using the control scheme.
     self:move(-10 * deltaTime, 0)
 end
-
 ```
