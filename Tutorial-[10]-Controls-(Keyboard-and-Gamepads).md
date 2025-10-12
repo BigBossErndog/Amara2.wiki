@@ -75,3 +75,4 @@ if Controls:isDown("left") then -- Using the control scheme.
     self:move(-10 * deltaTime, 0)
 end
 ```
+[Click here for Tutorial [11] Node Input (clicking and hovering)](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B11%5D-Node-Input-(clicking-and-hovering))
