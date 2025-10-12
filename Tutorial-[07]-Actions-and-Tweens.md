@@ -165,7 +165,7 @@ onCreate = function(self)
     
     -- Count to 10 in 10 seconds.
     self.tween:to({
-        target = data,
+        target = data, -- Set the target lua table or node.
         number = 10,
         duration = 10,
         onProgress = function() -- Calls every time the tween progresses.
