@@ -168,7 +168,7 @@ onCreate = function(self)
         target = data, -- Set the target lua table or node.
         number = 10,
         duration = 10,
-        onProgress = function() -- Calls every time the tween progresses.
+        onProgress = function()
             print(data.number)
         end
     })
