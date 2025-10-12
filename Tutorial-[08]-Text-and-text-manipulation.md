@@ -84,12 +84,18 @@ You can manipulate text in various ways.
 You directly enter tags within the string of text:
 
 ```lua
-myText.text = "This is {color="red"}Red{end}" -- The 'Red' part will be colored red.
+myText.text = "This is ${red}Red${end}" -- The 'Red' part will be colored red.
+```
+Every tag takes the format ```${key}```. The key can be a color, or you can use a lua table!
+
+For example:
+```lua
+myText.text = "Oooohhh I'm a ${alpha = 0.5}ghoooosssttt${end}" -- ghoooosssttt will be translucent.
 ```
 
-But you can also use a text manipulator for greater control!
+You can also use a text manipulator for greater control!
 
-Text manipulators are functions which act on each characer of a Text.
+Text manipulators are functions which act on each character of a Text.
 
 ```lua
 -- Sets to the key 'hint'
@@ -113,7 +119,7 @@ This manipulator will cause the text to become yellow and shake around, and fade
 You can then you can use it like so:
 
 ```lua
-myText.text = "This is an obvious {hint}HINT{end}!" -- targets the word 'HINT' only.
+myText.text = "This is an obvious ${hint}HINT${end}!" -- targets the word 'HINT' only.
 
 -- Or you can do this to set the manipulator for the entire text.
 myText.manipulator = "hint"
