@@ -66,6 +66,13 @@ For this you can use Control Schemes!
 
 ```lua
 local leftControl = Controls:scheme("left")
+leftControl:setKeys(Key.Left, Key.A) -- Sets the left control to Left Arrow key and A.
+leftControl:addKeys(Key.J) -- Appends the J key to left control.
 
+leftControl:setButtons(Button.DpadLeft) -- Adds the left dpad button on a gamepad to left control.
+
+if Controls:isDown("left") then -- Using the control scheme.
+    self:move(-10 * deltaTime, 0)
+end
 
 ```
