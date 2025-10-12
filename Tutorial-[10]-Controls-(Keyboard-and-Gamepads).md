@@ -58,3 +58,14 @@ Gamepads.onGamepadDisconnected = function(gamepad) -- Callback is fired when a g
 end
 
 ```
+
+## Control Schemes
+
+Sometimes you want to bind several inputs under a single control. Or maybe you just want an easy way to bind Keyboard and Gamepads to a single control.
+For this you can use Control Schemes!
+
+```lua
+local leftControl = Controls:scheme("left")
+
+
+```
