@@ -150,3 +150,5 @@ onCreate = function(self)
     self.audio:play("randomSound") -- Play random sound.
 end
 ```
+
+[Click here for Tutorial [10] Controls (Keyboards and Gamepads)](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B10%5D-Controls-(Keyboard-and-Gamepads))
