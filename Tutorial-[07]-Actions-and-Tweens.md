@@ -155,4 +155,25 @@ end
 
 Experiment with tweening many different Node properties! (Also report if any are causing crashes :D)
 
+You actually don't have to just tween nodes either, you can tween any lua table! As long as the one handling the tween is a node.
+
+```lua
+onCreate = function(self)
+    local data = {
+        number = 0
+    }
+    
+    -- Count to 10 in 10 seconds.
+    self.tween:to({
+        target = data,
+        number = 10,
+        duration = 10,
+        onProgress = function() -- Calls every time the tween progresses.
+            print(data.number)
+        end
+    })
+end
+```
+
+
 [Click here for Tutorial [08] Text and text manipulation](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B08%5D-Text-and-text-manipulation)
