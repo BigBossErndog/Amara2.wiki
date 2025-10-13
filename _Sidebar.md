@@ -15,7 +15,7 @@
 - [[08] Text and text manipulation](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B08%5D-Text-and-text-manipulation)
 - [[09] Audio (Sounds and Music)](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B09%5D-Audio-(Sounds-and-Music))
 - [[10] Controls (Keyboard and Gamepads)](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B10%5D-Controls-(Keyboard-and-Gamepads))
-- [11] Node Input (clicking and hovering)
+- [[11] Node Input (clicking and hovering)](https://github.com/BigBossErndog/Amara2/wiki/Tutorial-%5B11%5D-Node-Input-(clicking-and-hovering))
 - [12] A crash course on making GUI
 - [13] Tilemaps (using Tiled)
 - [14] Particle Emitter
