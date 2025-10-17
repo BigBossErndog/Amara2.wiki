@@ -19,3 +19,7 @@ Contact me (Ernest Placido) at:
 - https://x.com/ErnestPlacido
 - contact.bigbosserndog@gmail.com
 
+If you have any questions you can also join the [Discord Server](https://discord.gg/wEfZN8zGnT)!
+
+## Donate
+If you like using Amara2 consider donating on [ko-fi](https://ko-fi.com/ernestplacido)!
