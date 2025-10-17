@@ -7,7 +7,9 @@ Welcome to the Amara2 wiki!
 - [Games Page](https://github.com/BigBossErndog/Amara2/wiki/Games-Made-With-Amara2)
 
 ## API Docs
-*TODO*
+[Full List Of Nodes](https://github.com/BigBossErndog/Amara2/wiki/Full-List-Of-Nodes)
+
+*TODO: Proper detailed API documentation.*
 
 If you or any others create your own tutorials or documentation, please let me know!
 I'd love to add them to this page!
