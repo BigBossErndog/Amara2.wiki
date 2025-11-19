@@ -24,6 +24,8 @@
 - Container
 - TextureContainer
 - ShaderContainer (OpenGL mode only).
+- ShaderLayer (OpenGL mode only).
+- ShaderCamera (OpenGL mode only).
 - Tilemap
 - TilemapLayer
 - NineSlice
